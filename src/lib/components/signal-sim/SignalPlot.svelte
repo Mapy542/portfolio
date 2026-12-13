@@ -1,5 +1,7 @@
 <script lang="ts">
-	import { onDestroy, onMount } from 'svelte';
+	import { onDestroy, onMount, tick } from 'svelte';
+
+	import { theme } from '#lib/stores/theme.js';
 
 	export let title = 'Signal Plot';
 	export let times: number[] = [];
@@ -66,10 +68,10 @@
 		const styles = container ? getComputedStyle(container) : null;
 
 		return {
-			text: styles?.getPropertyValue('--theme-text-secondary').trim() || '#425563',
-			grid: 'rgba(79, 115, 136, 0.18)',
-			background: 'rgba(255, 255, 255, 0)',
-			cursor: styles?.getPropertyValue('--theme-highlight').trim() || '#0097c1'
+			text: styles?.getPropertyValue('--theme-text-secondary').trim() || 'gray',
+			grid: styles?.getPropertyValue('--theme-bg-secondary').trim() || 'lightgray',
+			background: 'rgba(0, 0, 0, 0)',
+			cursor: styles?.getPropertyValue('--theme-highlight').trim() || 'royalblue'
 		};
 	}
 
@@ -179,6 +181,11 @@
 	$: if (plotly && container && plotInputs) {
 		void renderPlot();
 	}
+
+	// Theme CSS variables are rewritten after the store changes, so re-read them next tick.
+	$: if (plotly && container && $theme) {
+		void tick().then(renderPlot);
+	}
 </script>
 
 <div class="signal-plot-shell">
@@ -191,7 +198,7 @@
 <style>
 	.signal-plot-shell {
 		display: grid;
-		gap: 0.5rem;
+		gap: 0.25rem;
 	}
 
 	.signal-plot__toolbar {
@@ -200,17 +207,29 @@
 	}
 
 	.signal-plot__reset {
-		padding: 0.4rem 0.7rem;
-		border: 1px solid color-mix(in srgb, var(--theme-highlight) 24%, transparent);
-		border-radius: 0.7rem;
-		background: color-mix(in srgb, var(--theme-bg-primary) 80%, white 20%);
+		padding: 0.2rem 0.5rem;
+		border: 1px solid var(--theme-bg-tertiary);
+		border-radius: var(--theme-img-border-radius);
+		background: var(--theme-bg-secondary);
 		color: var(--theme-text-primary);
 		font: inherit;
+		font-size: 0.82rem;
 		cursor: pointer;
+		transition: background var(--transition-length, 160ms) ease;
+	}
+
+	.signal-plot__reset:hover {
+		background: color-mix(in srgb, var(--theme-accent) 45%, var(--theme-bg-secondary));
+		border-color: var(--theme-highlight);
+	}
+
+	.signal-plot__reset:focus-visible {
+		outline: 2px solid var(--theme-highlight);
+		outline-offset: 1px;
 	}
 
 	.signal-plot {
-		min-height: 16rem;
+		min-height: 14rem;
 		width: 100%;
 	}
 </style>

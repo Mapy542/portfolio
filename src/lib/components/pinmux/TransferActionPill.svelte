@@ -5,12 +5,15 @@
 	export let exportLabel: string | null = null;
 	export let onImport: (() => void) | null = null;
 	export let onExport: (() => void) | null = null;
+	export let shareLabel: string | null = null;
+	export let onShare: (() => void) | null = null;
 
 	$: hasImport = !!importLabel && !!onImport;
 	$: hasExport = !!exportLabel && !!onExport;
+	$: hasShare = !!shareLabel && !!onShare;
 </script>
 
-{#if hasImport || hasExport}
+{#if hasImport || hasExport || hasShare}
 	<div class="action-pill" role="group" aria-label={groupLabel}>
 		{#if hasImport}
 			<button
@@ -48,6 +51,24 @@
 			</button>
 		{/if}
 
+		{#if hasShare}
+			{#if hasImport || hasExport}
+				<span class="action-pill__separator" aria-hidden="true"></span>
+			{/if}
+			<button
+				type="button"
+				class="action-pill__icon-button"
+				aria-label={shareLabel ?? undefined}
+				title={shareLabel ?? undefined}
+				on:click={() => onShare?.()}
+			>
+				<svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1" />
+					<path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" />
+				</svg>
+			</button>
+		{/if}
+
 		<span class="action-pill__type">{formatLabel}</span>
 	</div>
 {/if}
@@ -59,10 +80,7 @@
 			--pinmux-divider,
 			color-mix(in srgb, var(--transfer-pill-accent) 18%, transparent)
 		);
-		--transfer-pill-surface: var(
-			--pinmux-surface-elevated,
-			color-mix(in srgb, var(--theme-bg-primary, white) 82%, white 18%)
-		);
+		--transfer-pill-surface: var(--pinmux-surface-elevated, var(--theme-bg-primary));
 		display: inline-flex;
 		align-items: center;
 		gap: 0.14rem;

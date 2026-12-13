@@ -4,7 +4,7 @@
 	"family": "CH32H415",
 	"name": "CH32H415REU6",
 	"version": "0.2.0",
-	"description": "Generated from the WCH CH32H415 parser pipeline for CH32H415REU6 QFN60X6. Includes synthesized routing extracted from Table 2-1-3 CH32H415 Pin definitions. CH32H415REU6 is a CH32H415 MCU in a 60-pin QFN60X6 package. This generated definition includes 54 peripheral blocks covering ADC with 15 input channels, CAN, 4 I2C buses, 2 op-amps, USB full-speed, 4 SPI buses, and 8 serial ports.",
+	"description": "Generated from the WCH CH32H415 parser pipeline for CH32H415REU6 QFN60X6. Pin-level alternate functions (AF0-AF15, selected per pin through GPIOx_AFLR/AFHR) are extracted from Table 2-1-3 CH32H415 Pin definitions and reconciled with the datasheet pin alternate-function tables; SDMMC and UHSIF use AFIO_PCFR1 remap groups, and analog functions bypass the AF multiplexer. CH32H415REU6 is a CH32H415 MCU in a 60-pin QFN60X6 package. This generated definition includes 53 peripheral blocks covering ADC with 15 input channels, CAN, 4 I2C buses, 2 op-amps, USB high-speed and full-speed, 4 SPI buses, 10 timers, and 8 serial ports.",
 	"package": {
 		"name": "QFN60X6",
 		"kind": "quad",
@@ -185,9 +185,9 @@
 			"supportedModes": ["auto", "gpio-input", "gpio-output"]
 		},
 		{
-			"id": "PE15",
+			"id": "PE15_PB10",
 			"packageNumber": "29",
-			"name": "PE15",
+			"name": "PE15/PB10",
 			"supportedModes": ["auto", "gpio-input", "gpio-output"]
 		},
 		{
@@ -384,12 +384,7 @@
 			"label": "ADC",
 			"description": "Analog-to-digital converter with 15 analog input channels.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "IN0",
@@ -399,8 +394,8 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "ADC_IN0",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa0-adc-in0"]
 						}
 					]
 				},
@@ -412,8 +407,8 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "ADC_IN1",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa1-adc-in1"]
 						}
 					]
 				},
@@ -425,8 +420,8 @@
 					"candidates": [
 						{
 							"pinId": "PA2",
-							"af": "ADC_IN2",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa2-adc-in2"]
 						}
 					]
 				},
@@ -438,8 +433,8 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "ADC_IN3",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa3-adc-in3"]
 						}
 					]
 				},
@@ -451,8 +446,8 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "ADC_IN4",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa4-adc-in4"]
 						}
 					]
 				},
@@ -464,8 +459,8 @@
 					"candidates": [
 						{
 							"pinId": "PA5",
-							"af": "ADC_IN5",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa5-adc-in5"]
 						}
 					]
 				},
@@ -477,8 +472,8 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "ADC_IN6",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa6-adc-in6"]
 						}
 					]
 				},
@@ -490,8 +485,8 @@
 					"candidates": [
 						{
 							"pinId": "PA7",
-							"af": "ADC_IN7",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa7-adc-in7"]
 						}
 					]
 				},
@@ -503,8 +498,8 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "ADC_IN8",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pb0-adc-in8"]
 						}
 					]
 				},
@@ -516,8 +511,8 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "ADC_IN9",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pb1-adc-in9"]
 						}
 					]
 				},
@@ -529,8 +524,8 @@
 					"candidates": [
 						{
 							"pinId": "PC0",
-							"af": "ADC_IN10",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc0-adc-in10"]
 						}
 					]
 				},
@@ -542,8 +537,8 @@
 					"candidates": [
 						{
 							"pinId": "PC1",
-							"af": "ADC_IN11",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc1-adc-in11"]
 						}
 					]
 				},
@@ -555,8 +550,8 @@
 					"candidates": [
 						{
 							"pinId": "PC2",
-							"af": "ADC_IN12",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc2-adc-in12"]
 						}
 					]
 				},
@@ -568,8 +563,8 @@
 					"candidates": [
 						{
 							"pinId": "PC3",
-							"af": "ADC_IN13",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc3-adc-in13"]
 						}
 					]
 				},
@@ -581,8 +576,8 @@
 					"candidates": [
 						{
 							"pinId": "PC4",
-							"af": "ADC_IN14",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc4-adc-in14"]
 						}
 					]
 				}
@@ -594,12 +589,7 @@
 			"label": "CAN1",
 			"description": "Controller Area Network interface with TX and RX signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -609,23 +599,23 @@
 					"candidates": [
 						{
 							"pinId": "PA12",
-							"af": "CAN1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa12-af9-can1-tx"]
 						},
 						{
 							"pinId": "PA14",
-							"af": "CAN1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa14-af5-can1-tx"]
 						},
 						{
 							"pinId": "PB7",
-							"af": "CAN1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb7-af3-can1-tx"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "CAN1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb9-af9-can1-tx"]
 						}
 					]
 				},
@@ -637,23 +627,23 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "CAN1_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa11-af9-can1-rx"]
 						},
 						{
 							"pinId": "PA13",
-							"af": "CAN1_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa13-af5-can1-rx"]
 						},
 						{
 							"pinId": "PB6",
-							"af": "CAN1_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb6-af3-can1-rx"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "CAN1_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb8-af9-can1-rx"]
 						}
 					]
 				}
@@ -665,12 +655,7 @@
 			"label": "CAN2",
 			"description": "Controller Area Network interface with TX and RX signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -679,14 +664,14 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PB13",
-							"af": "CAN2_TX",
-							"routingOptionIds": ["default"]
+							"pinId": "PB6",
+							"af": "AF9",
+							"routingOptionIds": ["pb6-af9-can2-tx"]
 						},
 						{
-							"pinId": "PB6",
-							"af": "CAN2_TX",
-							"routingOptionIds": ["default"]
+							"pinId": "PB13",
+							"af": "AF9",
+							"routingOptionIds": ["pb13-af9-can2-tx"]
 						}
 					]
 				},
@@ -698,8 +683,8 @@
 					"candidates": [
 						{
 							"pinId": "PB12",
-							"af": "CAN2_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb12-af9-can2-rx"]
 						}
 					]
 				}
@@ -711,12 +696,7 @@
 			"label": "CAN3",
 			"description": "Controller Area Network interface with TX and RX signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -726,8 +706,8 @@
 					"candidates": [
 						{
 							"pinId": "PF3",
-							"af": "CAN3_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pf3-af2-can3-tx"]
 						}
 					]
 				},
@@ -739,13 +719,13 @@
 					"candidates": [
 						{
 							"pinId": "PC4",
-							"af": "CAN3_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc4-af6-can3-rx"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "CAN3_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pf4-af2-can3-rx"]
 						}
 					]
 				}
@@ -755,18 +735,9 @@
 			"id": "CMP1",
 			"family": "CMP",
 			"label": "CMP1",
-			"description": "On-chip analog comparator with a positive input, a negative input, and a comparator output. Supports 2 pin-routing options.",
+			"description": "On-chip analog comparator with a positive input, a negative input, and a comparator output.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				},
-				{
-					"id": "remap-1",
-					"label": "Remap 1"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "INP",
@@ -776,8 +747,8 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "CMP1_P0",
-							"routingOptionIds": ["default"]
+							"af": "CMP_P0",
+							"routingOptionIds": ["pb0-cmp-p0"]
 						}
 					]
 				},
@@ -789,13 +760,13 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "CMP1_N0",
-							"routingOptionIds": ["default"]
+							"af": "CMP_N0",
+							"routingOptionIds": ["pb1-cmp-n0"]
 						},
 						{
 							"pinId": "PC4",
-							"af": "CMP1_N1",
-							"routingOptionIds": ["remap-1"]
+							"af": "CMP_N1",
+							"routingOptionIds": ["pc4-cmp-n1"]
 						}
 					]
 				},
@@ -807,28 +778,29 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "CMP1_OUT",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pa6-af10-cmp1-out"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "CMP1_OUT",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PE12",
-							"af": "CMP1_OUT",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PE15",
-							"af": "CMP1_OUT",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb12-af13-cmp1-out"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "CMP1_OUT",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pe6-af11-cmp1-out"]
+						},
+						{
+							"pinId": "PE12",
+							"af": "AF13",
+							"routingOptionIds": ["pe12-af13-cmp1-out"]
+						},
+						{
+							"pinId": "PE15_PB10",
+							"af": "AF13 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af13-cmp1-out"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				}
@@ -840,12 +812,7 @@
 			"label": "DAC1",
 			"description": "Digital-to-analog converter with 1 analog output channel.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "OUT1",
@@ -855,8 +822,8 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "DAC1_OUT1",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa4-dac1-out"]
 						}
 					]
 				}
@@ -868,12 +835,7 @@
 			"label": "DAC2",
 			"description": "Digital-to-analog converter with 1 analog output channel.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "OUT2",
@@ -883,8 +845,8 @@
 					"candidates": [
 						{
 							"pinId": "PA5",
-							"af": "DAC2_OUT2",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa5-dac2-out"]
 						}
 					]
 				}
@@ -896,12 +858,7 @@
 			"label": "DFSDM1",
 			"description": "Digital filter for sigma-delta modulators with CKOUT, CKIN0, CKIN1, DATIN0, and DATIN1 signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CKOUT",
@@ -911,18 +868,18 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "DFSDM1_CKOUT",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb0-af6-dfsdm1-ckout"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "DFSDM1_CKOUT",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc2-af6-dfsdm1-ckout"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "DFSDM1_CKOUT",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pd3-af3-dfsdm1-ckout"]
 						}
 					]
 				},
@@ -934,8 +891,8 @@
 					"candidates": [
 						{
 							"pinId": "PC0",
-							"af": "DFSDM1_CKIN0",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc0-af3-dfsdm1-ckin0"]
 						}
 					]
 				},
@@ -947,13 +904,13 @@
 					"candidates": [
 						{
 							"pinId": "PB13",
-							"af": "DFSDM1_CKIN1",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb13-af6-dfsdm1-ckin1"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "DFSDM1_CKIN1",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc2-af3-dfsdm1-ckin1"]
 						}
 					]
 				},
@@ -965,8 +922,8 @@
 					"candidates": [
 						{
 							"pinId": "PC1",
-							"af": "DFSDM1_DATIN0",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc1-af3-dfsdm1-datin0"]
 						}
 					]
 				},
@@ -978,18 +935,18 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "DFSDM1_DATIN1",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb1-af6-dfsdm1-datin1"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "DFSDM1_DATIN1",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb12-af6-dfsdm1-datin1"]
 						},
 						{
 							"pinId": "PC3",
-							"af": "DFSDM1_DATIN1",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc3-af3-dfsdm1-datin1"]
 						}
 					]
 				}
@@ -1001,12 +958,7 @@
 			"label": "DVP",
 			"description": "Digital video port interface with pixel, sync, and control signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "D0",
@@ -1016,18 +968,18 @@
 					"candidates": [
 						{
 							"pinId": "PA9",
-							"af": "DVP_D0",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa9-af13-dvp-d0"]
 						},
 						{
 							"pinId": "PC6",
-							"af": "DVP_D0",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc6-af13-dvp-d0"]
 						},
 						{
 							"pinId": "PE0",
-							"af": "DVP_D0",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pe0-af11-dvp-d0"]
 						}
 					]
 				},
@@ -1039,13 +991,13 @@
 					"candidates": [
 						{
 							"pinId": "PA10",
-							"af": "DVP_D1",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa10-af13-dvp-d1"]
 						},
 						{
 							"pinId": "PC7",
-							"af": "DVP_D1",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc7-af13-dvp-d1"]
 						}
 					]
 				},
@@ -1057,18 +1009,18 @@
 					"candidates": [
 						{
 							"pinId": "PB13",
-							"af": "DVP_D2",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb13-af13-dvp-d2"]
 						},
 						{
 							"pinId": "PC8",
-							"af": "DVP_D2",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc8-af13-dvp-d2"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "DVP_D2",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pf4-af13-dvp-d2"]
 						}
 					]
 				},
@@ -1080,18 +1032,18 @@
 					"candidates": [
 						{
 							"pinId": "PC9",
-							"af": "DVP_D3",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc9-af13-dvp-d3"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "DVP_D3",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pe3-af13-dvp-d3"]
 						},
 						{
 							"pinId": "PF5",
-							"af": "DVP_D3",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pf5-af13-dvp-d3"]
 						}
 					]
 				},
@@ -1103,13 +1055,13 @@
 					"candidates": [
 						{
 							"pinId": "PC11",
-							"af": "DVP_D4",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc11-af13-dvp-d4"]
 						},
 						{
 							"pinId": "PE4",
-							"af": "DVP_D4",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pe4-af13-dvp-d4"]
 						}
 					]
 				},
@@ -1121,18 +1073,18 @@
 					"candidates": [
 						{
 							"pinId": "PB3",
-							"af": "DVP_D5",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb3-af13-dvp-d5"]
 						},
 						{
 							"pinId": "PB6",
-							"af": "DVP_D5",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb6-af13-dvp-d5"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "DVP_D5",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pd3-af13-dvp-d5"]
 						}
 					]
 				},
@@ -1144,13 +1096,13 @@
 					"candidates": [
 						{
 							"pinId": "PB8",
-							"af": "DVP_D6",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb8-af13-dvp-d6"]
 						},
 						{
 							"pinId": "PE5",
-							"af": "DVP_D6",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pe5-af13-dvp-d6"]
 						}
 					]
 				},
@@ -1162,13 +1114,13 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "DVP_D7",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb9-af13-dvp-d7"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "DVP_D7",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pe6-af13-dvp-d7"]
 						}
 					]
 				},
@@ -1180,13 +1132,13 @@
 					"candidates": [
 						{
 							"pinId": "PC10",
-							"af": "DVP_D8",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc10-af13-dvp-d8"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "DVP_D8",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pf4-af11-dvp-d8"]
 						}
 					]
 				},
@@ -1198,13 +1150,13 @@
 					"candidates": [
 						{
 							"pinId": "PC12",
-							"af": "DVP_D9",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pc12-af13-dvp-d9"]
 						},
 						{
 							"pinId": "PF3",
-							"af": "DVP_D9",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pf3-af11-dvp-d9"]
 						}
 					]
 				},
@@ -1216,13 +1168,13 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "DVP_HSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa4-af13-dvp-hsync"]
 						},
 						{
 							"pinId": "PB13",
-							"af": "DVP_HSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb13-af8-dvp-hsync"]
 						}
 					]
 				},
@@ -1234,13 +1186,13 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "DVP_PCLK",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa6-af13-dvp-pclk"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "DVP_PCLK",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pb12-af15-dvp-pclk"]
 						}
 					]
 				},
@@ -1252,23 +1204,23 @@
 					"candidates": [
 						{
 							"pinId": "PA5",
-							"af": "DVP_VSYNC",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB14",
-							"af": "DVP_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pa5-af11-dvp-vsync"]
 						},
 						{
 							"pinId": "PB7",
-							"af": "DVP_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb7-af13-dvp-vsync"]
+						},
+						{
+							"pinId": "PB14",
+							"af": "AF15",
+							"routingOptionIds": ["pb14-af15-dvp-vsync"]
 						},
 						{
 							"pinId": "PF3",
-							"af": "DVP_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pf3-af13-dvp-vsync"]
 						}
 					]
 				}
@@ -1280,12 +1232,7 @@
 			"label": "HSADC1",
 			"description": "Analog-to-digital converter with 4 analog input channels.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "IN0",
@@ -1295,8 +1242,8 @@
 					"candidates": [
 						{
 							"pinId": "PC0",
-							"af": "HSADC1_IN0",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc0-hsadc-in0"]
 						}
 					]
 				},
@@ -1308,8 +1255,8 @@
 					"candidates": [
 						{
 							"pinId": "PC1",
-							"af": "HSADC1_IN1",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc1-hsadc-in1"]
 						}
 					]
 				},
@@ -1321,8 +1268,8 @@
 					"candidates": [
 						{
 							"pinId": "PC2",
-							"af": "HSADC1_IN2",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc2-hsadc-in2"]
 						}
 					]
 				},
@@ -1334,8 +1281,8 @@
 					"candidates": [
 						{
 							"pinId": "PC3",
-							"af": "HSADC1_IN3",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pc3-hsadc-in3"]
 						}
 					]
 				}
@@ -1347,12 +1294,7 @@
 			"label": "I2C1",
 			"description": "I2C bus controller with SCL and SDA signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "SCL",
@@ -1362,13 +1304,13 @@
 					"candidates": [
 						{
 							"pinId": "PB6",
-							"af": "I2C1_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb6-af4-i2c1-scl"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "I2C1_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb8-af4-i2c1-scl"]
 						}
 					]
 				},
@@ -1380,13 +1322,13 @@
 					"candidates": [
 						{
 							"pinId": "PB7",
-							"af": "I2C1_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb7-af4-i2c1-sda"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "I2C1_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb9-af4-i2c1-sda"]
 						}
 					]
 				}
@@ -1398,12 +1340,7 @@
 			"label": "I2C2",
 			"description": "I2C bus controller with SCL, SDA, and SMBA signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "SCL",
@@ -1413,13 +1350,14 @@
 					"candidates": [
 						{
 							"pinId": "PC0",
-							"af": "I2C2_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pc0-af9-i2c2-scl"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "I2C2_SCL",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF4 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af4-i2c2-scl"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -1431,13 +1369,13 @@
 					"candidates": [
 						{
 							"pinId": "PB11",
-							"af": "I2C2_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb11-af4-i2c2-sda"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "I2C2_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pc1-af9-i2c2-sda"]
 						}
 					]
 				},
@@ -1449,13 +1387,13 @@
 					"candidates": [
 						{
 							"pinId": "PB12",
-							"af": "I2C2_SMBA",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb12-af4-i2c2-smba"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "I2C2_SMBA",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pc2-af9-i2c2-smba"]
 						}
 					]
 				}
@@ -1467,12 +1405,7 @@
 			"label": "I2C3",
 			"description": "I2C bus controller with SCL, SDA, and SMBA signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "SCL",
@@ -1482,8 +1415,8 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "I2C3_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa14-af7-i2c3-scl"]
 						}
 					]
 				},
@@ -1495,13 +1428,13 @@
 					"candidates": [
 						{
 							"pinId": "PA13",
-							"af": "I2C3_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa13-af7-i2c3-sda"]
 						},
 						{
 							"pinId": "PC9",
-							"af": "I2C3_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pc9-af4-i2c3-sda"]
 						}
 					]
 				},
@@ -1512,14 +1445,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA15",
-							"af": "I2C3_SMBA",
-							"routingOptionIds": ["default"]
+							"pinId": "PA9",
+							"af": "AF4",
+							"routingOptionIds": ["pa9-af4-i2c3-smba"]
 						},
 						{
-							"pinId": "PA9",
-							"af": "I2C3_SMBA",
-							"routingOptionIds": ["default"]
+							"pinId": "PA15",
+							"af": "AF7",
+							"routingOptionIds": ["pa15-af7-i2c3-smba"]
 						}
 					]
 				}
@@ -1531,12 +1464,7 @@
 			"label": "I2C4",
 			"description": "I2C bus controller with SCL, SDA, and SMBA signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "SCL",
@@ -1546,13 +1474,13 @@
 					"candidates": [
 						{
 							"pinId": "PB6",
-							"af": "I2C4_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb6-af6-i2c4-scl"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "I2C4_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb8-af6-i2c4-scl"]
 						}
 					]
 				},
@@ -1564,13 +1492,13 @@
 					"candidates": [
 						{
 							"pinId": "PB7",
-							"af": "I2C4_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb7-af6-i2c4-sda"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "I2C4_SDA",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb9-af6-i2c4-sda"]
 						}
 					]
 				},
@@ -1582,8 +1510,8 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "I2C4_SMBA",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pb9-af11-i2c4-smba"]
 						}
 					]
 				}
@@ -1595,12 +1523,7 @@
 			"label": "I2S2",
 			"description": "I2S digital audio interface with MCK, CK, WS, and SD signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "MCK",
@@ -1610,8 +1533,8 @@
 					"candidates": [
 						{
 							"pinId": "PC6",
-							"af": "I2S2_MCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc6-af5-i2s2-mck"]
 						}
 					]
 				},
@@ -1622,29 +1545,30 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PA12",
-							"af": "I2S2_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PA9",
+							"af": "AF5",
+							"routingOptionIds": ["pa9-af5-i2s2-ck"]
 						},
 						{
-							"pinId": "PA9",
-							"af": "I2S2_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PA12",
+							"af": "AF5",
+							"routingOptionIds": ["pa12-af5-i2s2-ck"]
 						},
 						{
 							"pinId": "PB13",
-							"af": "I2S2_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb13-af5-i2s2-ck"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "I2S2_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pd3-af5-i2s2-ck"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "I2S2_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF5 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af5-i2s2-ck"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -1656,23 +1580,23 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "I2S2_WS",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB12",
-							"af": "I2S2_WS",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa11-af5-i2s2-ws"]
 						},
 						{
 							"pinId": "PB4",
-							"af": "I2S2_WS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb4-af7-i2s2-ws"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "I2S2_WS",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb9-af5-i2s2-ws"]
+						},
+						{
+							"pinId": "PB12",
+							"af": "AF5",
+							"routingOptionIds": ["pb12-af5-i2s2-ws"]
 						}
 					]
 				},
@@ -1684,18 +1608,18 @@
 					"candidates": [
 						{
 							"pinId": "PB15",
-							"af": "I2S2_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb15-af5-i2s2-sd"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "I2S2_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc1-af5-i2s2-sd"]
 						},
 						{
 							"pinId": "PC3",
-							"af": "I2S2_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc3-af5-i2s2-sd"]
 						}
 					]
 				}
@@ -1707,12 +1631,7 @@
 			"label": "I2S3",
 			"description": "I2S digital audio interface with MCK, CK, WS, and SD signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "MCK",
@@ -1722,13 +1641,13 @@
 					"candidates": [
 						{
 							"pinId": "PB6",
-							"af": "I2S3_MCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb6-af5-i2s3-mck"]
 						},
 						{
 							"pinId": "PC7",
-							"af": "I2S3_MCK",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc7-af6-i2s3-mck"]
 						}
 					]
 				},
@@ -1740,18 +1659,18 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "I2S3_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa14-af1-i2s3-ck"]
 						},
 						{
 							"pinId": "PB3",
-							"af": "I2S3_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb3-af6-i2s3-ck"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "I2S3_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc10-af6-i2s3-ck"]
 						}
 					]
 				},
@@ -1762,14 +1681,14 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PA15",
-							"af": "I2S3_WS",
-							"routingOptionIds": ["default"]
+							"pinId": "PA4",
+							"af": "AF6",
+							"routingOptionIds": ["pa4-af6-i2s3-ws"]
 						},
 						{
-							"pinId": "PA4",
-							"af": "I2S3_WS",
-							"routingOptionIds": ["default"]
+							"pinId": "PA15",
+							"af": "AF6",
+							"routingOptionIds": ["pa15-af6-i2s3-ws"]
 						}
 					]
 				},
@@ -1781,13 +1700,13 @@
 					"candidates": [
 						{
 							"pinId": "PA13",
-							"af": "I2S3_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa13-af1-i2s3-sd"]
 						},
 						{
 							"pinId": "PC12",
-							"af": "I2S3_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc12-af6-i2s3-sd"]
 						}
 					]
 				}
@@ -1799,12 +1718,7 @@
 			"label": "I3C1",
 			"description": "I3C1 peripheral with 2 configurable signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "SCL",
@@ -1814,13 +1728,13 @@
 					"candidates": [
 						{
 							"pinId": "PC4",
-							"af": "I3C1_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc4-af7-i3c1-scl"]
 						},
 						{
 							"pinId": "PE14",
-							"af": "I3C1_SCL",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pe14-af3-i3c1-scl"]
 						}
 					]
 				},
@@ -1831,9 +1745,10 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PE15",
-							"af": "I3C1_SDA",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF3 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af3-i3c1-sda"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				}
@@ -1845,12 +1760,7 @@
 			"label": "LPTIM1",
 			"description": "Low-power timer with IN1, IN2, and ETR signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "IN1",
@@ -1860,8 +1770,8 @@
 					"candidates": [
 						{
 							"pinId": "PE0",
-							"af": "LPTIM1_IN1",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pe0-af1-lptim1-in1"]
 						}
 					]
 				},
@@ -1873,8 +1783,8 @@
 					"candidates": [
 						{
 							"pinId": "PF5",
-							"af": "LPTIM1_IN2",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pf5-af1-lptim1-in2"]
 						}
 					]
 				},
@@ -1886,8 +1796,8 @@
 					"candidates": [
 						{
 							"pinId": "PF4",
-							"af": "LPTIM1_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pf4-af1-lptim1-etr"]
 						}
 					]
 				}
@@ -1899,12 +1809,7 @@
 			"label": "LPTIM2",
 			"description": "Low-power timer with IN1, OUT, and ETR signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "IN1",
@@ -1913,9 +1818,10 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PE15",
-							"af": "LPTIM2_IN1",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF3 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af3-lptim2-in1"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -1927,8 +1833,8 @@
 					"candidates": [
 						{
 							"pinId": "PB13",
-							"af": "LPTIM2_OUT",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb13-af3-lptim2-out"]
 						}
 					]
 				},
@@ -1940,8 +1846,8 @@
 					"candidates": [
 						{
 							"pinId": "PB11",
-							"af": "LPTIM2_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb11-af3-lptim2-etr"]
 						}
 					]
 				}
@@ -1953,12 +1859,7 @@
 			"label": "LTDC",
 			"description": "LCD-TFT display controller interface with RGB data, sync, clock, and data-enable signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CLK",
@@ -1968,18 +1869,18 @@
 					"candidates": [
 						{
 							"pinId": "PA15",
-							"af": "LTDC_CLK",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pa15-af15-ltdc-clk"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "LTDC_CLK",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb14-af14-ltdc-clk"]
 						},
 						{
 							"pinId": "PE14",
-							"af": "LTDC_CLK",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe14-af14-ltdc-clk"]
 						}
 					]
 				},
@@ -1991,13 +1892,13 @@
 					"candidates": [
 						{
 							"pinId": "PC12",
-							"af": "LTDC_DE",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pc12-af15-ltdc-de"]
 						},
 						{
 							"pinId": "PE13",
-							"af": "LTDC_DE",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe13-af14-ltdc-de"]
 						}
 					]
 				},
@@ -2009,18 +1910,18 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "LTDC_HSYNC",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PC10",
-							"af": "LTDC_HSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pa6-af11-ltdc-hsync"]
 						},
 						{
 							"pinId": "PC6",
-							"af": "LTDC_HSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc6-af14-ltdc-hsync"]
+						},
+						{
+							"pinId": "PC10",
+							"af": "AF15",
+							"routingOptionIds": ["pc10-af15-ltdc-hsync"]
 						}
 					]
 				},
@@ -2032,23 +1933,23 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "LTDC_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa4-af14-ltdc-vsync"]
 						},
 						{
 							"pinId": "PA7",
-							"af": "LTDC_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa7-af14-ltdc-vsync"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "LTDC_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pb12-af10-ltdc-vsync"]
 						},
 						{
 							"pinId": "PC11",
-							"af": "LTDC_VSYNC",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pc11-af15-ltdc-vsync"]
 						}
 					]
 				},
@@ -2060,13 +1961,13 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "LTDC_R0",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa0-af14-ltdc-r0"]
 						},
 						{
 							"pinId": "PA14",
-							"af": "LTDC_R0",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pa14-af15-ltdc-r0"]
 						}
 					]
 				},
@@ -2078,8 +1979,8 @@
 					"candidates": [
 						{
 							"pinId": "PA2",
-							"af": "LTDC_R1",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa2-af14-ltdc-r1"]
 						}
 					]
 				},
@@ -2091,13 +1992,13 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "LTDC_R2",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa1-af14-ltdc-r2"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "LTDC_R2",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc10-af14-ltdc-r2"]
 						}
 					]
 				},
@@ -2109,13 +2010,13 @@
 					"candidates": [
 						{
 							"pinId": "PA15",
-							"af": "LTDC_R3",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa15-af9-ltdc-r3"]
 						},
 						{
 							"pinId": "PB0",
-							"af": "LTDC_R3",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb0-af9-ltdc-r3"]
 						}
 					]
 				},
@@ -2126,14 +2027,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA11",
-							"af": "LTDC_R4",
-							"routingOptionIds": ["default"]
+							"pinId": "PA5",
+							"af": "AF14",
+							"routingOptionIds": ["pa5-af14-ltdc-r4"]
 						},
 						{
-							"pinId": "PA5",
-							"af": "LTDC_R4",
-							"routingOptionIds": ["default"]
+							"pinId": "PA11",
+							"af": "AF14",
+							"routingOptionIds": ["pa11-af14-ltdc-r4"]
 						}
 					]
 				},
@@ -2144,19 +2045,19 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA12",
-							"af": "LTDC_R5",
-							"routingOptionIds": ["default"]
+							"pinId": "PA9",
+							"af": "AF14",
+							"routingOptionIds": ["pa9-af14-ltdc-r5"]
 						},
 						{
-							"pinId": "PA9",
-							"af": "LTDC_R5",
-							"routingOptionIds": ["default"]
+							"pinId": "PA12",
+							"af": "AF14",
+							"routingOptionIds": ["pa12-af14-ltdc-r5"]
 						},
 						{
 							"pinId": "PC0",
-							"af": "LTDC_R5",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc0-af14-ltdc-r5"]
 						}
 					]
 				},
@@ -2168,18 +2069,18 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "LTDC_R6",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb1-af9-ltdc-r6"]
 						},
 						{
 							"pinId": "PC12",
-							"af": "LTDC_R6",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc12-af14-ltdc-r6"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "LTDC_R6",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pd3-af15-ltdc-r6"]
 						}
 					]
 				},
@@ -2191,13 +2092,14 @@
 					"candidates": [
 						{
 							"pinId": "PC4",
-							"af": "LTDC_R7",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc4-af14-ltdc-r7"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "LTDC_R7",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF14 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af14-ltdc-r7"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -2209,18 +2111,18 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "LTDC_G0",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb1-af14-ltdc-g0"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "LTDC_G0",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb14-af6-ltdc-g0"]
 						},
 						{
 							"pinId": "PE5",
-							"af": "LTDC_G0",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe5-af14-ltdc-g0"]
 						}
 					]
 				},
@@ -2232,13 +2134,13 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "LTDC_G1",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb0-af14-ltdc-g1"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "LTDC_G1",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe6-af14-ltdc-g1"]
 						}
 					]
 				},
@@ -2250,13 +2152,13 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "LTDC_G2",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa6-af14-ltdc-g2"]
 						},
 						{
 							"pinId": "PC0",
-							"af": "LTDC_G2",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pc0-af11-ltdc-g2"]
 						}
 					]
 				},
@@ -2268,18 +2170,18 @@
 					"candidates": [
 						{
 							"pinId": "PC9",
-							"af": "LTDC_G3",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pc9-af10-ltdc-g3"]
 						},
 						{
 							"pinId": "PE11",
-							"af": "LTDC_G3",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe11-af14-ltdc-g3"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "LTDC_G3",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pf4-af9-ltdc-g3"]
 						}
 					]
 				},
@@ -2291,13 +2193,14 @@
 					"candidates": [
 						{
 							"pinId": "PC8",
-							"af": "LTDC_G4",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc8-af14-ltdc-g4"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "LTDC_G4",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF14 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af14-ltdc-g4"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -2309,18 +2212,18 @@
 					"candidates": [
 						{
 							"pinId": "PB11",
-							"af": "LTDC_G5",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb11-af14-ltdc-g5"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "LTDC_G5",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc1-af14-ltdc-g5"]
 						},
 						{
 							"pinId": "PF3",
-							"af": "LTDC_G5",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pf3-af15-ltdc-g5"]
 						}
 					]
 				},
@@ -2332,13 +2235,13 @@
 					"candidates": [
 						{
 							"pinId": "PC7",
-							"af": "LTDC_G6",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc7-af14-ltdc-g6"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "LTDC_G6",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pf4-af15-ltdc-g6"]
 						}
 					]
 				},
@@ -2350,18 +2253,18 @@
 					"candidates": [
 						{
 							"pinId": "PB15",
-							"af": "LTDC_G7",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb15-af14-ltdc-g7"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "LTDC_G7",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pd3-af14-ltdc-g7"]
 						},
 						{
 							"pinId": "PF5",
-							"af": "LTDC_G7",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pf5-af15-ltdc-g7"]
 						}
 					]
 				},
@@ -2373,13 +2276,13 @@
 					"candidates": [
 						{
 							"pinId": "PE4",
-							"af": "LTDC_B0",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe4-af14-ltdc-b0"]
 						},
 						{
 							"pinId": "PF3",
-							"af": "LTDC_B0",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pf3-af14-ltdc-b0"]
 						}
 					]
 				},
@@ -2391,18 +2294,18 @@
 					"candidates": [
 						{
 							"pinId": "PA10",
-							"af": "LTDC_B1",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa10-af14-ltdc-b1"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "LTDC_B1",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pc10-af10-ltdc-b1"]
 						},
 						{
 							"pinId": "PE0",
-							"af": "LTDC_B1",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe0-af14-ltdc-b1"]
 						}
 					]
 				},
@@ -2413,24 +2316,24 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA13",
-							"af": "LTDC_B2",
-							"routingOptionIds": ["default"]
+							"pinId": "PA3",
+							"af": "AF9",
+							"routingOptionIds": ["pa3-af9-ltdc-b2"]
 						},
 						{
-							"pinId": "PA3",
-							"af": "LTDC_B2",
-							"routingOptionIds": ["default"]
+							"pinId": "PA13",
+							"af": "AF8",
+							"routingOptionIds": ["pa13-af8-ltdc-b2"]
 						},
 						{
 							"pinId": "PC9",
-							"af": "LTDC_B2",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc9-af14-ltdc-b2"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "LTDC_B2",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pf4-af14-ltdc-b2"]
 						}
 					]
 				},
@@ -2442,13 +2345,13 @@
 					"candidates": [
 						{
 							"pinId": "PE0",
-							"af": "LTDC_B3",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pe0-af15-ltdc-b3"]
 						},
 						{
 							"pinId": "PF5",
-							"af": "LTDC_B3",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pf5-af14-ltdc-b3"]
 						}
 					]
 				},
@@ -2460,28 +2363,28 @@
 					"candidates": [
 						{
 							"pinId": "PA10",
-							"af": "LTDC_B4",
-							"routingOptionIds": ["default"]
+							"af": "AF12",
+							"routingOptionIds": ["pa10-af12-ltdc-b4"]
 						},
 						{
 							"pinId": "PA15",
-							"af": "LTDC_B4",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pa15-af10-ltdc-b4"]
 						},
 						{
 							"pinId": "PC11",
-							"af": "LTDC_B4",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pc11-af14-ltdc-b4"]
 						},
 						{
 							"pinId": "PE0",
-							"af": "LTDC_B4",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pe0-af9-ltdc-b4"]
 						},
 						{
 							"pinId": "PE12",
-							"af": "LTDC_B4",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pe12-af14-ltdc-b4"]
 						}
 					]
 				},
@@ -2493,8 +2396,8 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "LTDC_B5",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa3-af14-ltdc-b5"]
 						}
 					]
 				},
@@ -2506,18 +2409,18 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "LTDC_B6",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa14-af14-ltdc-b6"]
 						},
 						{
 							"pinId": "PA15",
-							"af": "LTDC_B6",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pa15-af14-ltdc-b6"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "LTDC_B6",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb8-af14-ltdc-b6"]
 						}
 					]
 				},
@@ -2529,8 +2432,31 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "LTDC_B7",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb9-af14-ltdc-b7"]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "MCO",
+			"family": "MCO",
+			"label": "MCO",
+			"description": "Microcontroller clock output.",
+			"colorHint": null,
+			"routingOptions": [],
+			"signals": [
+				{
+					"id": "OUT",
+					"label": "OUT",
+					"required": false,
+					"defaultEnabled": false,
+					"candidates": [
+						{
+							"pinId": "PB0",
+							"af": "AF0",
+							"routingOptionIds": ["pb0-af0-mco-out"]
 						}
 					]
 				}
@@ -2540,19 +2466,46 @@
 			"id": "OPA1",
 			"family": "OPA",
 			"label": "OPA1",
-			"description": "On-chip operational amplifier with an analog output. Supports 2 pin-routing options.",
+			"description": "On-chip operational amplifier with a positive input, a negative input, and an analog output.",
 			"colorHint": null,
-			"routingOptions": [
+			"routingOptions": [],
+			"signals": [
 				{
-					"id": "default",
-					"label": "Default"
+					"id": "INP",
+					"label": "INP",
+					"required": true,
+					"defaultEnabled": true,
+					"candidates": [
+						{
+							"pinId": "PA6",
+							"af": "OPA1_P1",
+							"routingOptionIds": ["pa6-opa1-p1"]
+						},
+						{
+							"pinId": "PB0",
+							"af": "OPA1_P0",
+							"routingOptionIds": ["pb0-opa1-p0"]
+						}
+					]
 				},
 				{
-					"id": "remap-1",
-					"label": "Remap 1"
-				}
-			],
-			"signals": [
+					"id": "INN",
+					"label": "INN",
+					"required": true,
+					"defaultEnabled": true,
+					"candidates": [
+						{
+							"pinId": "PA7",
+							"af": "OPA1_N1",
+							"routingOptionIds": ["pa7-opa1-n1"]
+						},
+						{
+							"pinId": "PB1",
+							"af": "OPA1_N0",
+							"routingOptionIds": ["pb1-opa1-n0"]
+						}
+					]
+				},
 				{
 					"id": "OUT",
 					"label": "OUT",
@@ -2560,66 +2513,14 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PC4",
-							"af": "OPA1_OUT0",
-							"routingOptionIds": ["default"]
-						},
-						{
 							"pinId": "PA5",
 							"af": "OPA1_OUT1",
-							"routingOptionIds": ["remap-1"]
-						}
-					]
-				},
-				{
-					"id": "N0",
-					"label": "N0",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
+							"routingOptionIds": ["pa5-opa1-out1"]
+						},
 						{
-							"pinId": "PB1",
-							"af": "OPA1_N0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "N1",
-					"label": "N1",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA7",
-							"af": "OPA1_N1",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "P0",
-					"label": "P0",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PB0",
-							"af": "OPA1_P0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "P1",
-					"label": "P1",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA6",
-							"af": "OPA1_P1",
-							"routingOptionIds": ["default"]
+							"pinId": "PC4",
+							"af": "OPA1_OUT0",
+							"routingOptionIds": ["pc4-opa1-out0"]
 						}
 					]
 				}
@@ -2629,19 +2530,46 @@
 			"id": "OPA3",
 			"family": "OPA",
 			"label": "OPA3",
-			"description": "On-chip operational amplifier with an analog output. Supports 2 pin-routing options.",
+			"description": "On-chip operational amplifier with a positive input, a negative input, and an analog output.",
 			"colorHint": null,
-			"routingOptions": [
+			"routingOptions": [],
+			"signals": [
 				{
-					"id": "default",
-					"label": "Default"
+					"id": "INP",
+					"label": "INP",
+					"required": true,
+					"defaultEnabled": true,
+					"candidates": [
+						{
+							"pinId": "PA2",
+							"af": "OPA3_P1",
+							"routingOptionIds": ["pa2-opa3-p1"]
+						},
+						{
+							"pinId": "PC2",
+							"af": "OPA3_P0",
+							"routingOptionIds": ["pc2-opa3-p0"]
+						}
+					]
 				},
 				{
-					"id": "remap-1",
-					"label": "Remap 1"
-				}
-			],
-			"signals": [
+					"id": "INN",
+					"label": "INN",
+					"required": true,
+					"defaultEnabled": true,
+					"candidates": [
+						{
+							"pinId": "PA3",
+							"af": "OPA3_N1",
+							"routingOptionIds": ["pa3-opa3-n1"]
+						},
+						{
+							"pinId": "PC3",
+							"af": "OPA3_N0",
+							"routingOptionIds": ["pc3-opa3-n0"]
+						}
+					]
+				},
 				{
 					"id": "OUT",
 					"label": "OUT",
@@ -2651,64 +2579,12 @@
 						{
 							"pinId": "PA0",
 							"af": "OPA3_OUT0",
-							"routingOptionIds": ["default"]
+							"routingOptionIds": ["pa0-opa3-out0"]
 						},
 						{
 							"pinId": "PA4",
 							"af": "OPA3_OUT1",
-							"routingOptionIds": ["remap-1"]
-						}
-					]
-				},
-				{
-					"id": "N0",
-					"label": "N0",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PC3",
-							"af": "OPA3_N0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "N1",
-					"label": "N1",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA3",
-							"af": "OPA3_N1",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "P0",
-					"label": "P0",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PC2",
-							"af": "OPA3_P0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "P1",
-					"label": "P1",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA2",
-							"af": "OPA3_P1",
-							"routingOptionIds": ["default"]
+							"routingOptionIds": ["pa4-opa3-out1"]
 						}
 					]
 				}
@@ -2720,12 +2596,7 @@
 			"label": "OTG_FS",
 			"description": "USB interface with DM, DP, and ID signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "DM",
@@ -2735,8 +2606,8 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "OTG_FS_DM",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa11-otg-dm"]
 						}
 					]
 				},
@@ -2748,8 +2619,8 @@
 					"candidates": [
 						{
 							"pinId": "PA12",
-							"af": "OTG_FS_DP",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa12-otg-dp"]
 						}
 					]
 				},
@@ -2761,8 +2632,8 @@
 					"candidates": [
 						{
 							"pinId": "PA10",
-							"af": "OTG_FS_ID",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa10-otg-id"]
 						}
 					]
 				},
@@ -2774,8 +2645,8 @@
 					"candidates": [
 						{
 							"pinId": "PA9",
-							"af": "OTG_FS_VBUS",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pa9-otg-vbus"]
 						}
 					]
 				}
@@ -2787,12 +2658,7 @@
 			"label": "PIOC",
 			"description": "PIOC peripheral with 2 configurable signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "IO0",
@@ -2802,23 +2668,23 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "PIOC_IO0",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa0-af5-pioc-io0"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "PIOC_IO0",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb8-af5-pioc-io0"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "PIOC_IO0",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc1-af7-pioc-io0"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "PIOC_IO0",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pe3-af5-pioc-io0"]
 						}
 					]
 				},
@@ -2830,304 +2696,23 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "PIOC_IO1",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb9-af7-pioc-io1"]
 						},
 						{
 							"pinId": "PC0",
-							"af": "PIOC_IO1",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc0-af5-pioc-io1"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "PIOC_IO1",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pc2-af8-pioc-io1"]
 						},
 						{
 							"pinId": "PE4",
-							"af": "PIOC_IO1",
-							"routingOptionIds": ["default"]
-						}
-					]
-				}
-			]
-		},
-		{
-			"id": "QUADSPI1",
-			"family": "QUADSPI",
-			"label": "QUADSPI1",
-			"description": "Quad-SPI memory interface with clock, chip-select, and bank I/O signals.",
-			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
-			"signals": [
-				{
-					"id": "SCSN",
-					"label": "SCSN",
-					"required": true,
-					"defaultEnabled": true,
-					"candidates": [
-						{
-							"pinId": "PB6",
-							"af": "QUADSPI1_SCSN",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SCSXN",
-					"label": "SCSXN",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PC11",
-							"af": "QUADSPI1_SCSXN",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO0",
-					"label": "SIO0",
-					"required": true,
-					"defaultEnabled": true,
-					"candidates": [
-						{
-							"pinId": "PC9",
-							"af": "QUADSPI1_SIO0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO1",
-					"label": "SIO1",
-					"required": true,
-					"defaultEnabled": true,
-					"candidates": [
-						{
-							"pinId": "PC10",
-							"af": "QUADSPI1_SIO1",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO3",
-					"label": "SIO3",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA1",
-							"af": "QUADSPI1_SIO3",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIOX2",
-					"label": "SIOX2",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PF3",
-							"af": "QUADSPI1_SIOX2",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIOX3",
-					"label": "SIOX3",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PF5",
-							"af": "QUADSPI1_SIOX3",
-							"routingOptionIds": ["default"]
-						}
-					]
-				}
-			]
-		},
-		{
-			"id": "QUADSPI2",
-			"family": "QUADSPI",
-			"label": "QUADSPI2",
-			"description": "Quad-SPI memory interface with clock, chip-select, and bank I/O signals.",
-			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
-			"signals": [
-				{
-					"id": "SCSN",
-					"label": "SCSN",
-					"required": true,
-					"defaultEnabled": true,
-					"candidates": [
-						{
-							"pinId": "PE11",
-							"af": "QUADSPI2_SCSN",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SCSXN",
-					"label": "SCSXN",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PC1",
-							"af": "QUADSPI2_SCSXN",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PE15",
-							"af": "QUADSPI2_SCSXN",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO0",
-					"label": "SIO0",
-					"required": true,
-					"defaultEnabled": true,
-					"candidates": [
-						{
-							"pinId": "PE12",
-							"af": "QUADSPI2_SIO0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO1",
-					"label": "SIO1",
-					"required": true,
-					"defaultEnabled": true,
-					"candidates": [
-						{
-							"pinId": "PE13",
-							"af": "QUADSPI2_SIO1",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO2",
-					"label": "SIO2",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PE14",
-							"af": "QUADSPI2_SIO2",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIO3",
-					"label": "SIO3",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PC0",
-							"af": "QUADSPI2_SIO3",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PE15",
-							"af": "QUADSPI2_SIO3",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIOX0",
-					"label": "SIOX0",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PB11",
-							"af": "QUADSPI2_SIOX0",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB13",
-							"af": "QUADSPI2_SIOX0",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PC2",
-							"af": "QUADSPI2_SIOX0",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIOX1",
-					"label": "SIOX1",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PB12",
-							"af": "QUADSPI2_SIOX1",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB14",
-							"af": "QUADSPI2_SIOX1",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PC3",
-							"af": "QUADSPI2_SIOX1",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIOX2",
-					"label": "SIOX2",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA0",
-							"af": "QUADSPI2_SIOX2",
-							"routingOptionIds": ["default"]
-						}
-					]
-				},
-				{
-					"id": "SIOX3",
-					"label": "SIOX3",
-					"required": false,
-					"defaultEnabled": false,
-					"candidates": [
-						{
-							"pinId": "PA1",
-							"af": "QUADSPI2_SIOX3",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pe4-af4-pioc-io1"]
 						}
 					]
 				}
@@ -3139,12 +2724,7 @@
 			"label": "SAI1_A",
 			"description": "Serial audio interface with MCLK, SCK, FS, and SD signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "MCLK",
@@ -3154,8 +2734,8 @@
 					"candidates": [
 						{
 							"pinId": "PC0",
-							"af": "SAI1_A_MCLK",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc0-af7-sai1-a-mclk"]
 						}
 					]
 				},
@@ -3167,13 +2747,13 @@
 					"candidates": [
 						{
 							"pinId": "PC2",
-							"af": "SAI1_A_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc2-af7-sai1-a-sck"]
 						},
 						{
 							"pinId": "PE5",
-							"af": "SAI1_A_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pe5-af6-sai1-a-sck"]
 						}
 					]
 				},
@@ -3185,13 +2765,13 @@
 					"candidates": [
 						{
 							"pinId": "PC3",
-							"af": "SAI1_A_FS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc3-af7-sai1-a-fs"]
 						},
 						{
 							"pinId": "PE4",
-							"af": "SAI1_A_FS",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pe4-af6-sai1-a-fs"]
 						}
 					]
 				},
@@ -3203,13 +2783,13 @@
 					"candidates": [
 						{
 							"pinId": "PC1",
-							"af": "SAI1_A_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc1-af6-sai1-a-sd"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "SAI1_A_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pe6-af6-sai1-a-sd"]
 						}
 					]
 				}
@@ -3221,12 +2801,7 @@
 			"label": "SAI1_B",
 			"description": "Serial audio interface with MCLK, SCK, FS, and SD signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "MCLK",
@@ -3236,8 +2811,8 @@
 					"candidates": [
 						{
 							"pinId": "PC9",
-							"af": "SAI1_B_MCLK",
-							"routingOptionIds": ["default"]
+							"af": "AF15",
+							"routingOptionIds": ["pc9-af15-sai1-b-mclk"]
 						}
 					]
 				},
@@ -3249,8 +2824,8 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "SAI1_B_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa14-af13-sai1-b-sck"]
 						}
 					]
 				},
@@ -3262,8 +2837,8 @@
 					"candidates": [
 						{
 							"pinId": "PA15",
-							"af": "SAI1_B_FS",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa15-af13-sai1-b-fs"]
 						}
 					]
 				},
@@ -3275,13 +2850,13 @@
 					"candidates": [
 						{
 							"pinId": "PA13",
-							"af": "SAI1_B_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pa13-af13-sai1-b-sd"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "SAI1_B_SD",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pe3-af6-sai1-b-sd"]
 						}
 					]
 				}
@@ -3293,12 +2868,7 @@
 			"label": "SDIO",
 			"description": "SDMMC host interface with CK, CMD, D0, D1, D2, D3, D4, D5, D6, and D7 signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CK",
@@ -3308,13 +2878,13 @@
 					"candidates": [
 						{
 							"pinId": "PB11",
-							"af": "SDIO_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb11-af8-sdio-ck"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "SDIO_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pc1-af11-sdio-ck"]
 						}
 					]
 				},
@@ -3326,13 +2896,14 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "SDIO_CMD",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa0-af9-sdio-cmd"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "SDIO_CMD",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF8 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af8-sdio-cmd"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -3344,8 +2915,8 @@
 					"candidates": [
 						{
 							"pinId": "PB14",
-							"af": "SDIO_D0",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb14-af9-sdio-d0"]
 						}
 					]
 				},
@@ -3357,8 +2928,8 @@
 					"candidates": [
 						{
 							"pinId": "PB15",
-							"af": "SDIO_D1",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb15-af9-sdio-d1"]
 						}
 					]
 				},
@@ -3370,8 +2941,8 @@
 					"candidates": [
 						{
 							"pinId": "PB3",
-							"af": "SDIO_D2",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb3-af9-sdio-d2"]
 						}
 					]
 				},
@@ -3383,13 +2954,13 @@
 					"candidates": [
 						{
 							"pinId": "PB4",
-							"af": "SDIO_D3",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb4-af9-sdio-d3"]
 						},
 						{
 							"pinId": "PE11",
-							"af": "SDIO_D3",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pe11-af8-sdio-d3"]
 						}
 					]
 				},
@@ -3401,13 +2972,13 @@
 					"candidates": [
 						{
 							"pinId": "PB8",
-							"af": "SDIO_D4",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pb8-af10-sdio-d4"]
 						},
 						{
 							"pinId": "PE12",
-							"af": "SDIO_D4",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pe12-af8-sdio-d4"]
 						}
 					]
 				},
@@ -3419,13 +2990,13 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "SDIO_D5",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pb9-af10-sdio-d5"]
 						},
 						{
 							"pinId": "PE13",
-							"af": "SDIO_D5",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pe13-af8-sdio-d5"]
 						}
 					]
 				},
@@ -3437,13 +3008,13 @@
 					"candidates": [
 						{
 							"pinId": "PC6",
-							"af": "SDIO_D6",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pc6-af9-sdio-d6"]
 						},
 						{
 							"pinId": "PE14",
-							"af": "SDIO_D6",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pe14-af8-sdio-d6"]
 						}
 					]
 				},
@@ -3455,13 +3026,14 @@
 					"candidates": [
 						{
 							"pinId": "PC7",
-							"af": "SDIO_D7",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pc7-af9-sdio-d7"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "SDIO_D7",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF8 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af8-sdio-d7"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				}
@@ -3473,12 +3045,7 @@
 			"label": "SPI1",
 			"description": "SPI controller with NSS, SCK, MISO, and MOSI signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "NSS",
@@ -3487,19 +3054,19 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA15",
-							"af": "SPI1_NSS",
-							"routingOptionIds": ["default"]
+							"pinId": "PA4",
+							"af": "AF5",
+							"routingOptionIds": ["pa4-af5-spi1-nss"]
 						},
 						{
-							"pinId": "PA4",
-							"af": "SPI1_NSS",
-							"routingOptionIds": ["default"]
+							"pinId": "PA15",
+							"af": "AF5",
+							"routingOptionIds": ["pa15-af5-spi1-nss"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "SPI1_NSS",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pf4-af5-spi1-nss"]
 						}
 					]
 				},
@@ -3511,18 +3078,18 @@
 					"candidates": [
 						{
 							"pinId": "PA5",
-							"af": "SPI1_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa5-af5-spi1-sck"]
 						},
 						{
 							"pinId": "PB3",
-							"af": "SPI1_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb3-af5-spi1-sck"]
 						},
 						{
 							"pinId": "PF5",
-							"af": "SPI1_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pf5-af5-spi1-sck"]
 						}
 					]
 				},
@@ -3534,18 +3101,18 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "SPI1_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa6-af5-spi1-miso"]
 						},
 						{
 							"pinId": "PB4",
-							"af": "SPI1_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb4-af5-spi1-miso"]
 						},
 						{
 							"pinId": "PF3",
-							"af": "SPI1_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pf3-af5-spi1-miso"]
 						}
 					]
 				},
@@ -3557,8 +3124,8 @@
 					"candidates": [
 						{
 							"pinId": "PA7",
-							"af": "SPI1_MOSI",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa7-af5-spi1-mosi"]
 						}
 					]
 				}
@@ -3570,12 +3137,7 @@
 			"label": "SPI2",
 			"description": "SPI controller with NSS, SCK, MISO, and MOSI signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "NSS",
@@ -3585,23 +3147,23 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "SPI2_NSS",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB12",
-							"af": "SPI2_NSS",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pa11-af5-spi2-nss"]
 						},
 						{
 							"pinId": "PB4",
-							"af": "SPI2_NSS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb4-af7-spi2-nss"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "SPI2_NSS",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb9-af5-spi2-nss"]
+						},
+						{
+							"pinId": "PB12",
+							"af": "AF5",
+							"routingOptionIds": ["pb12-af5-spi2-nss"]
 						}
 					]
 				},
@@ -3612,29 +3174,30 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PA12",
-							"af": "SPI2_SCK",
-							"routingOptionIds": ["default"]
+							"pinId": "PA9",
+							"af": "AF5",
+							"routingOptionIds": ["pa9-af5-spi2-sck"]
 						},
 						{
-							"pinId": "PA9",
-							"af": "SPI2_SCK",
-							"routingOptionIds": ["default"]
+							"pinId": "PA12",
+							"af": "AF5",
+							"routingOptionIds": ["pa12-af5-spi2-sck"]
 						},
 						{
 							"pinId": "PB13",
-							"af": "SPI2_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb13-af5-spi2-sck"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "SPI2_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pd3-af5-spi2-sck"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "SPI2_SCK",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF5 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af5-spi2-sck"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -3646,13 +3209,13 @@
 					"candidates": [
 						{
 							"pinId": "PB14",
-							"af": "SPI2_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb14-af5-spi2-miso"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "SPI2_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc2-af5-spi2-miso"]
 						}
 					]
 				},
@@ -3664,18 +3227,18 @@
 					"candidates": [
 						{
 							"pinId": "PB15",
-							"af": "SPI2_MOSI",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb15-af5-spi2-mosi"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "SPI2_MOSI",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc1-af5-spi2-mosi"]
 						},
 						{
 							"pinId": "PC3",
-							"af": "SPI2_MOSI",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc3-af5-spi2-mosi"]
 						}
 					]
 				}
@@ -3687,12 +3250,7 @@
 			"label": "SPI3",
 			"description": "SPI controller with NSS, SCK, MISO, and MOSI signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "NSS",
@@ -3701,14 +3259,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA15",
-							"af": "SPI3_NSS",
-							"routingOptionIds": ["default"]
+							"pinId": "PA4",
+							"af": "AF6",
+							"routingOptionIds": ["pa4-af6-spi3-nss"]
 						},
 						{
-							"pinId": "PA4",
-							"af": "SPI3_NSS",
-							"routingOptionIds": ["default"]
+							"pinId": "PA15",
+							"af": "AF6",
+							"routingOptionIds": ["pa15-af6-spi3-nss"]
 						}
 					]
 				},
@@ -3720,18 +3278,18 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "SPI3_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa14-af1-spi3-sck"]
 						},
 						{
 							"pinId": "PB3",
-							"af": "SPI3_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb3-af6-spi3-sck"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "SPI3_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc10-af6-spi3-sck"]
 						}
 					]
 				},
@@ -3743,18 +3301,18 @@
 					"candidates": [
 						{
 							"pinId": "PB4",
-							"af": "SPI3_MISO",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PC11",
-							"af": "SPI3_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pb4-af6-spi3-miso"]
 						},
 						{
 							"pinId": "PC9",
-							"af": "SPI3_MISO",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pc9-af5-spi3-miso"]
+						},
+						{
+							"pinId": "PC11",
+							"af": "AF6",
+							"routingOptionIds": ["pc11-af6-spi3-miso"]
 						}
 					]
 				},
@@ -3766,13 +3324,13 @@
 					"candidates": [
 						{
 							"pinId": "PA13",
-							"af": "SPI3_MOSI",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa13-af1-spi3-mosi"]
 						},
 						{
 							"pinId": "PC12",
-							"af": "SPI3_MOSI",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc12-af6-spi3-mosi"]
 						}
 					]
 				}
@@ -3784,12 +3342,7 @@
 			"label": "SPI4",
 			"description": "SPI controller with NSS, SCK, MISO, and MOSI signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "NSS",
@@ -3798,14 +3351,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PE11",
-							"af": "SPI4_NSS",
-							"routingOptionIds": ["default"]
+							"pinId": "PE4",
+							"af": "AF5",
+							"routingOptionIds": ["pe4-af5-spi4-nss"]
 						},
 						{
-							"pinId": "PE4",
-							"af": "SPI4_NSS",
-							"routingOptionIds": ["default"]
+							"pinId": "PE11",
+							"af": "AF5",
+							"routingOptionIds": ["pe11-af5-spi4-nss"]
 						}
 					]
 				},
@@ -3817,8 +3370,8 @@
 					"candidates": [
 						{
 							"pinId": "PE12",
-							"af": "SPI4_SCK",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pe12-af5-spi4-sck"]
 						}
 					]
 				},
@@ -3829,14 +3382,14 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PE13",
-							"af": "SPI4_MISO",
-							"routingOptionIds": ["default"]
+							"pinId": "PE5",
+							"af": "AF5",
+							"routingOptionIds": ["pe5-af5-spi4-miso"]
 						},
 						{
-							"pinId": "PE5",
-							"af": "SPI4_MISO",
-							"routingOptionIds": ["default"]
+							"pinId": "PE13",
+							"af": "AF5",
+							"routingOptionIds": ["pe13-af5-spi4-miso"]
 						}
 					]
 				},
@@ -3847,14 +3400,14 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PE14",
-							"af": "SPI4_MOSI",
-							"routingOptionIds": ["default"]
+							"pinId": "PE6",
+							"af": "AF5",
+							"routingOptionIds": ["pe6-af5-spi4-mosi"]
 						},
 						{
-							"pinId": "PE6",
-							"af": "SPI4_MOSI",
-							"routingOptionIds": ["default"]
+							"pinId": "PE14",
+							"af": "AF5",
+							"routingOptionIds": ["pe14-af5-spi4-mosi"]
 						}
 					]
 				}
@@ -3866,12 +3419,7 @@
 			"label": "SWPMI1",
 			"description": "Single-wire protocol master interface.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "IO",
@@ -3881,8 +3429,8 @@
 					"candidates": [
 						{
 							"pinId": "PC6",
-							"af": "SWPMI1_IO",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pc6-af11-swpmi1-io"]
 						}
 					]
 				},
@@ -3893,14 +3441,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PC10",
-							"af": "SWPMI1_RX",
-							"routingOptionIds": ["default"]
+							"pinId": "PC8",
+							"af": "AF11",
+							"routingOptionIds": ["pc8-af11-swpmi1-rx"]
 						},
 						{
-							"pinId": "PC8",
-							"af": "SWPMI1_RX",
-							"routingOptionIds": ["default"]
+							"pinId": "PC10",
+							"af": "AF11",
+							"routingOptionIds": ["pc10-af11-swpmi1-rx"]
 						}
 					]
 				},
@@ -3912,8 +3460,8 @@
 					"candidates": [
 						{
 							"pinId": "PC9",
-							"af": "SWPMI1_SUP",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pc9-af11-swpmi1-sup"]
 						}
 					]
 				},
@@ -3925,8 +3473,8 @@
 					"candidates": [
 						{
 							"pinId": "PC7",
-							"af": "SWPMI1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pc7-af11-swpmi1-tx"]
 						}
 					]
 				}
@@ -3934,16 +3482,11 @@
 		},
 		{
 			"id": "TIM1",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM1",
-			"description": "TIM1 peripheral with 9 configurable signals.",
+			"description": "Advanced-control timer with capture/compare channels CH1, CH2, CH3, and CH4, complementary outputs, a break input, and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1N",
@@ -3953,13 +3496,13 @@
 					"candidates": [
 						{
 							"pinId": "PA7",
-							"af": "TIM1_CH1N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa7-af1-tim1-ch1n"]
 						},
 						{
 							"pinId": "PB13",
-							"af": "TIM1_CH1N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb13-af1-tim1-ch1n"]
 						}
 					]
 				},
@@ -3971,13 +3514,13 @@
 					"candidates": [
 						{
 							"pinId": "PA9",
-							"af": "TIM1_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa9-af1-tim1-ch2"]
 						},
 						{
 							"pinId": "PE11",
-							"af": "TIM1_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pe11-af1-tim1-ch2"]
 						}
 					]
 				},
@@ -3989,13 +3532,13 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "TIM1_CH2N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb0-af1-tim1-ch2n"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "TIM1_CH2N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb14-af1-tim1-ch2n"]
 						}
 					]
 				},
@@ -4007,13 +3550,13 @@
 					"candidates": [
 						{
 							"pinId": "PA10",
-							"af": "TIM1_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa10-af1-tim1-ch3"]
 						},
 						{
 							"pinId": "PE13",
-							"af": "TIM1_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pe13-af1-tim1-ch3"]
 						}
 					]
 				},
@@ -4025,18 +3568,18 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "TIM1_CH3N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb1-af1-tim1-ch3n"]
 						},
 						{
 							"pinId": "PB15",
-							"af": "TIM1_CH3N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb15-af1-tim1-ch3n"]
 						},
 						{
 							"pinId": "PE12",
-							"af": "TIM1_CH3N",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pe12-af1-tim1-ch3n"]
 						}
 					]
 				},
@@ -4048,13 +3591,13 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "TIM1_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa11-af1-tim1-ch4"]
 						},
 						{
 							"pinId": "PE14",
-							"af": "TIM1_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pe14-af1-tim1-ch4"]
 						}
 					]
 				},
@@ -4066,18 +3609,19 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "TIM1_BKIN",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa6-af1-tim1-bkin"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "TIM1_BKIN",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb12-af1-tim1-bkin"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "TIM1_BKIN",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF1 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af1-tim1-bkin"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -4088,19 +3632,19 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA12",
-							"af": "TIM1_BKIN2",
-							"routingOptionIds": ["default"]
+							"pinId": "PA5",
+							"af": "AF2",
+							"routingOptionIds": ["pa5-af2-tim1-bkin2"]
 						},
 						{
-							"pinId": "PA5",
-							"af": "TIM1_BKIN2",
-							"routingOptionIds": ["default"]
+							"pinId": "PA12",
+							"af": "AF12",
+							"routingOptionIds": ["pa12-af12-tim1-bkin2"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "TIM1_BKIN2",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pe6-af1-tim1-bkin2"]
 						}
 					]
 				},
@@ -4112,8 +3656,8 @@
 					"candidates": [
 						{
 							"pinId": "PA12",
-							"af": "TIM1_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa12-af1-tim1-etr"]
 						}
 					]
 				}
@@ -4121,16 +3665,11 @@
 		},
 		{
 			"id": "TIM10",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM10",
-			"description": "TIM10 peripheral with 5 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4 and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4140,13 +3679,13 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "TIM10_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa6-af9-tim10-ch1"]
 						},
 						{
 							"pinId": "PB6",
-							"af": "TIM10_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pb6-af0-tim10-ch1"]
 						}
 					]
 				},
@@ -4158,13 +3697,13 @@
 					"candidates": [
 						{
 							"pinId": "PA7",
-							"af": "TIM10_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa7-af9-tim10-ch2"]
 						},
 						{
 							"pinId": "PB7",
-							"af": "TIM10_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pb7-af0-tim10-ch2"]
 						}
 					]
 				},
@@ -4176,13 +3715,13 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "TIM10_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pa3-af8-tim10-ch3"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "TIM10_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb8-af1-tim10-ch3"]
 						}
 					]
 				},
@@ -4194,13 +3733,13 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "TIM10_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa4-af9-tim10-ch4"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "TIM10_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb9-af1-tim10-ch4"]
 						}
 					]
 				},
@@ -4212,8 +3751,8 @@
 					"candidates": [
 						{
 							"pinId": "PA5",
-							"af": "TIM10_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pa5-af9-tim10-etr"]
 						}
 					]
 				}
@@ -4221,16 +3760,11 @@
 		},
 		{
 			"id": "TIM11",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM11",
-			"description": "TIM11 peripheral with 1 configurable signal.",
+			"description": "General-purpose timer with capture/compare channels CH1.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4240,13 +3774,13 @@
 					"candidates": [
 						{
 							"pinId": "PD3",
-							"af": "TIM11_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pd3-af2-tim11-ch1"]
 						},
 						{
 							"pinId": "PE0",
-							"af": "TIM11_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pe0-af13-tim11-ch1"]
 						}
 					]
 				}
@@ -4254,16 +3788,11 @@
 		},
 		{
 			"id": "TIM12",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM12",
-			"description": "TIM12 peripheral with 5 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4 and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4273,13 +3802,13 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "TIM12_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF5",
+							"routingOptionIds": ["pb1-af5-tim12-ch1"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "TIM12_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pe3-af3-tim12-ch1"]
 						}
 					]
 				},
@@ -4290,14 +3819,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PE13",
-							"af": "TIM12_CH2",
-							"routingOptionIds": ["default"]
+							"pinId": "PE4",
+							"af": "AF3",
+							"routingOptionIds": ["pe4-af3-tim12-ch2"]
 						},
 						{
-							"pinId": "PE4",
-							"af": "TIM12_CH2",
-							"routingOptionIds": ["default"]
+							"pinId": "PE13",
+							"af": "AF2",
+							"routingOptionIds": ["pe13-af2-tim12-ch2"]
 						}
 					]
 				},
@@ -4308,14 +3837,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PE14",
-							"af": "TIM12_CH3",
-							"routingOptionIds": ["default"]
+							"pinId": "PE5",
+							"af": "AF3",
+							"routingOptionIds": ["pe5-af3-tim12-ch3"]
 						},
 						{
-							"pinId": "PE5",
-							"af": "TIM12_CH3",
-							"routingOptionIds": ["default"]
+							"pinId": "PE14",
+							"af": "AF2",
+							"routingOptionIds": ["pe14-af2-tim12-ch3"]
 						}
 					]
 				},
@@ -4326,14 +3855,15 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PE15",
-							"af": "TIM12_CH4",
-							"routingOptionIds": ["default"]
+							"pinId": "PE6",
+							"af": "AF3",
+							"routingOptionIds": ["pe6-af3-tim12-ch4"]
 						},
 						{
-							"pinId": "PE6",
-							"af": "TIM12_CH4",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF2 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af2-tim12-ch4"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -4345,13 +3875,13 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "TIM12_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF13",
+							"routingOptionIds": ["pb0-af13-tim12-etr"]
 						},
 						{
 							"pinId": "PB3",
-							"af": "TIM12_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb3-af14-tim12-etr"]
 						}
 					]
 				}
@@ -4359,16 +3889,11 @@
 		},
 		{
 			"id": "TIM2",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM2",
-			"description": "TIM2 peripheral with 5 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4 and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4378,18 +3903,18 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "TIM2_CH1",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PA15",
-							"af": "TIM2_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa0-af1-tim2-ch1"]
 						},
 						{
 							"pinId": "PA5",
-							"af": "TIM2_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa5-af1-tim2-ch1"]
+						},
+						{
+							"pinId": "PA15",
+							"af": "AF1",
+							"routingOptionIds": ["pa15-af1-tim2-ch1"]
 						}
 					]
 				},
@@ -4401,13 +3926,13 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "TIM2_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa1-af1-tim2-ch2"]
 						},
 						{
 							"pinId": "PB3",
-							"af": "TIM2_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb3-af1-tim2-ch2"]
 						}
 					]
 				},
@@ -4419,13 +3944,14 @@
 					"candidates": [
 						{
 							"pinId": "PA2",
-							"af": "TIM2_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa2-af1-tim2-ch3"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "TIM2_CH3",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF1 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af1-tim2-ch3"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -4437,13 +3963,13 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "TIM2_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa3-af1-tim2-ch4"]
 						},
 						{
 							"pinId": "PB11",
-							"af": "TIM2_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pb11-af1-tim2-ch4"]
 						}
 					]
 				},
@@ -4455,18 +3981,18 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "TIM2_ETR",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PA15",
-							"af": "TIM2_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa0-af1-tim2-etr"]
 						},
 						{
 							"pinId": "PA5",
-							"af": "TIM2_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF1",
+							"routingOptionIds": ["pa5-af1-tim2-etr"]
+						},
+						{
+							"pinId": "PA15",
+							"af": "AF1",
+							"routingOptionIds": ["pa15-af1-tim2-etr"]
 						}
 					]
 				}
@@ -4474,16 +4000,11 @@
 		},
 		{
 			"id": "TIM3",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM3",
-			"description": "TIM3 peripheral with 4 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4493,23 +4014,23 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "TIM3_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa6-af2-tim3-ch1"]
 						},
 						{
 							"pinId": "PB4",
-							"af": "TIM3_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb4-af2-tim3-ch1"]
 						},
 						{
 							"pinId": "PC6",
-							"af": "TIM3_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc6-af2-tim3-ch1"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "TIM3_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pd3-af9-tim3-ch1"]
 						}
 					]
 				},
@@ -4521,13 +4042,13 @@
 					"candidates": [
 						{
 							"pinId": "PA7",
-							"af": "TIM3_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa7-af2-tim3-ch2"]
 						},
 						{
 							"pinId": "PC7",
-							"af": "TIM3_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc7-af2-tim3-ch2"]
 						}
 					]
 				},
@@ -4539,13 +4060,13 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "TIM3_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb0-af2-tim3-ch3"]
 						},
 						{
 							"pinId": "PC8",
-							"af": "TIM3_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc8-af2-tim3-ch3"]
 						}
 					]
 				},
@@ -4557,13 +4078,13 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "TIM3_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb1-af2-tim3-ch4"]
 						},
 						{
 							"pinId": "PC9",
-							"af": "TIM3_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc9-af2-tim3-ch4"]
 						}
 					]
 				}
@@ -4571,16 +4092,11 @@
 		},
 		{
 			"id": "TIM4",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM4",
-			"description": "TIM4 peripheral with 5 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4 and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4590,13 +4106,13 @@
 					"candidates": [
 						{
 							"pinId": "PB6",
-							"af": "TIM4_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb6-af2-tim4-ch1"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "TIM4_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pe3-af2-tim4-ch1"]
 						}
 					]
 				},
@@ -4608,13 +4124,13 @@
 					"candidates": [
 						{
 							"pinId": "PB7",
-							"af": "TIM4_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb7-af2-tim4-ch2"]
 						},
 						{
 							"pinId": "PE4",
-							"af": "TIM4_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pe4-af2-tim4-ch2"]
 						}
 					]
 				},
@@ -4626,13 +4142,13 @@
 					"candidates": [
 						{
 							"pinId": "PB8",
-							"af": "TIM4_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb8-af2-tim4-ch3"]
 						},
 						{
 							"pinId": "PE5",
-							"af": "TIM4_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pe5-af2-tim4-ch3"]
 						}
 					]
 				},
@@ -4644,13 +4160,13 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "TIM4_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb9-af2-tim4-ch4"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "TIM4_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pe6-af2-tim4-ch4"]
 						}
 					]
 				},
@@ -4662,8 +4178,8 @@
 					"candidates": [
 						{
 							"pinId": "PB4",
-							"af": "TIM4_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pb4-af10-tim4-etr"]
 						}
 					]
 				}
@@ -4671,16 +4187,11 @@
 		},
 		{
 			"id": "TIM5",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM5",
-			"description": "TIM5 peripheral with 5 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4 and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4690,13 +4201,13 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "TIM5_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa0-af2-tim5-ch1"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "TIM5_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc1-af2-tim5-ch1"]
 						}
 					]
 				},
@@ -4708,13 +4219,13 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "TIM5_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa1-af2-tim5-ch2"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "TIM5_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc2-af2-tim5-ch2"]
 						}
 					]
 				},
@@ -4726,13 +4237,13 @@
 					"candidates": [
 						{
 							"pinId": "PA2",
-							"af": "TIM5_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa2-af2-tim5-ch3"]
 						},
 						{
 							"pinId": "PC3",
-							"af": "TIM5_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc3-af2-tim5-ch3"]
 						}
 					]
 				},
@@ -4744,13 +4255,13 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "TIM5_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa3-af2-tim5-ch4"]
 						},
 						{
 							"pinId": "PB0",
-							"af": "TIM5_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb0-af4-tim5-ch4"]
 						}
 					]
 				},
@@ -4762,8 +4273,8 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "TIM5_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pa4-af2-tim5-etr"]
 						}
 					]
 				}
@@ -4771,16 +4282,11 @@
 		},
 		{
 			"id": "TIM8",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM8",
-			"description": "TIM8 peripheral with 10 configurable signals.",
+			"description": "Advanced-control timer with capture/compare channels CH1, CH2, CH3, and CH4, complementary outputs, a break input, and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4790,13 +4296,13 @@
 					"candidates": [
 						{
 							"pinId": "PC6",
-							"af": "TIM8_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc6-af3-tim8-ch1"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "TIM8_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pe3-af0-tim8-ch1"]
 						}
 					]
 				},
@@ -4808,18 +4314,18 @@
 					"candidates": [
 						{
 							"pinId": "PA5",
-							"af": "TIM8_CH1N",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pa5-af3-tim8-ch1n"]
 						},
 						{
 							"pinId": "PA7",
-							"af": "TIM8_CH1N",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pa7-af3-tim8-ch1n"]
 						},
 						{
 							"pinId": "PC1",
-							"af": "TIM8_CH1N",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pc1-af0-tim8-ch1n"]
 						}
 					]
 				},
@@ -4831,13 +4337,13 @@
 					"candidates": [
 						{
 							"pinId": "PC7",
-							"af": "TIM8_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc7-af3-tim8-ch2"]
 						},
 						{
 							"pinId": "PE4",
-							"af": "TIM8_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pe4-af0-tim8-ch2"]
 						}
 					]
 				},
@@ -4849,18 +4355,18 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "TIM8_CH2N",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb0-af3-tim8-ch2n"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "TIM8_CH2N",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb14-af3-tim8-ch2n"]
 						},
 						{
 							"pinId": "PC2",
-							"af": "TIM8_CH2N",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pc2-af0-tim8-ch2n"]
 						}
 					]
 				},
@@ -4872,13 +4378,13 @@
 					"candidates": [
 						{
 							"pinId": "PC8",
-							"af": "TIM8_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc8-af3-tim8-ch3"]
 						},
 						{
 							"pinId": "PE5",
-							"af": "TIM8_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pe5-af0-tim8-ch3"]
 						}
 					]
 				},
@@ -4890,18 +4396,18 @@
 					"candidates": [
 						{
 							"pinId": "PB1",
-							"af": "TIM8_CH3N",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb1-af3-tim8-ch3n"]
 						},
 						{
 							"pinId": "PB15",
-							"af": "TIM8_CH3N",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pb15-af3-tim8-ch3n"]
 						},
 						{
 							"pinId": "PC3",
-							"af": "TIM8_CH3N",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pc3-af0-tim8-ch3n"]
 						}
 					]
 				},
@@ -4913,13 +4419,13 @@
 					"candidates": [
 						{
 							"pinId": "PC9",
-							"af": "TIM8_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pc9-af3-tim8-ch4"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "TIM8_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pe6-af0-tim8-ch4"]
 						}
 					]
 				},
@@ -4931,18 +4437,18 @@
 					"candidates": [
 						{
 							"pinId": "PA6",
-							"af": "TIM8_BKIN",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pa6-af3-tim8-bkin"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "TIM8_BKIN",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb12-af2-tim8-bkin"]
 						},
 						{
 							"pinId": "PC0",
-							"af": "TIM8_BKIN",
-							"routingOptionIds": ["default"]
+							"af": "AF0",
+							"routingOptionIds": ["pc0-af0-tim8-bkin"]
 						}
 					]
 				},
@@ -4954,8 +4460,8 @@
 					"candidates": [
 						{
 							"pinId": "PB13",
-							"af": "TIM8_BKIN2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb13-af2-tim8-bkin2"]
 						}
 					]
 				},
@@ -4967,8 +4473,8 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "TIM8_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF3",
+							"routingOptionIds": ["pa0-af3-tim8-etr"]
 						}
 					]
 				}
@@ -4976,16 +4482,11 @@
 		},
 		{
 			"id": "TIM9",
-			"family": "Timer",
+			"family": "TIM",
 			"label": "TIM9",
-			"description": "TIM9 peripheral with 5 configurable signals.",
+			"description": "General-purpose timer with capture/compare channels CH1, CH2, CH3, and CH4 and an external trigger input.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CH1",
@@ -4995,18 +4496,18 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "TIM9_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pa0-af6-tim9-ch1"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "TIM9_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb14-af2-tim9-ch1"]
 						},
 						{
 							"pinId": "PC9",
-							"af": "TIM9_CH1",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc9-af6-tim9-ch1"]
 						}
 					]
 				},
@@ -5018,23 +4519,24 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "TIM9_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pa1-af6-tim9-ch2"]
 						},
 						{
 							"pinId": "PB15",
-							"af": "TIM9_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pb15-af2-tim9-ch2"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "TIM9_CH2",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc10-af2-tim9-ch2"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "TIM9_CH2",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF2 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af2-tim9-ch2"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -5046,23 +4548,23 @@
 					"candidates": [
 						{
 							"pinId": "PA2",
-							"af": "TIM9_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa2-af4-tim9-ch3"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "TIM9_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb12-af8-tim9-ch3"]
 						},
 						{
 							"pinId": "PC12",
-							"af": "TIM9_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc12-af2-tim9-ch3"]
 						},
 						{
 							"pinId": "PE5",
-							"af": "TIM9_CH3",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pe5-af4-tim9-ch3"]
 						}
 					]
 				},
@@ -5074,23 +4576,23 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "TIM9_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa3-af4-tim9-ch4"]
 						},
 						{
 							"pinId": "PB11",
-							"af": "TIM9_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF9",
+							"routingOptionIds": ["pb11-af9-tim9-ch4"]
 						},
 						{
 							"pinId": "PC11",
-							"af": "TIM9_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF2",
+							"routingOptionIds": ["pc11-af2-tim9-ch4"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "TIM9_CH4",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pe6-af4-tim9-ch4"]
 						}
 					]
 				},
@@ -5102,18 +4604,18 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "TIM9_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa4-af4-tim9-etr"]
 						},
 						{
 							"pinId": "PB13",
-							"af": "TIM9_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb13-af4-tim9-etr"]
 						},
 						{
 							"pinId": "PC8",
-							"af": "TIM9_ETR",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pc8-af6-tim9-etr"]
 						}
 					]
 				}
@@ -5125,12 +4627,7 @@
 			"label": "USART1",
 			"description": "USART serial interface with TX, RX, CTS, and RTS signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5140,18 +4637,18 @@
 					"candidates": [
 						{
 							"pinId": "PA9",
-							"af": "USART1_TX",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB14",
-							"af": "USART1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa9-af7-usart1-tx"]
 						},
 						{
 							"pinId": "PB6",
-							"af": "USART1_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb6-af7-usart1-tx"]
+						},
+						{
+							"pinId": "PB14",
+							"af": "AF4",
+							"routingOptionIds": ["pb14-af4-usart1-tx"]
 						}
 					]
 				},
@@ -5163,18 +4660,18 @@
 					"candidates": [
 						{
 							"pinId": "PA10",
-							"af": "USART1_RX",
-							"routingOptionIds": ["default"]
-						},
-						{
-							"pinId": "PB15",
-							"af": "USART1_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa10-af7-usart1-rx"]
 						},
 						{
 							"pinId": "PB7",
-							"af": "USART1_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb7-af7-usart1-rx"]
+						},
+						{
+							"pinId": "PB15",
+							"af": "AF4",
+							"routingOptionIds": ["pb15-af4-usart1-rx"]
 						}
 					]
 				},
@@ -5186,8 +4683,8 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "USART1_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa11-af7-usart1-cts"]
 						}
 					]
 				},
@@ -5199,8 +4696,8 @@
 					"candidates": [
 						{
 							"pinId": "PA12",
-							"af": "USART1_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa12-af7-usart1-rts"]
 						}
 					]
 				}
@@ -5212,12 +4709,7 @@
 			"label": "USART2",
 			"description": "USART serial interface with synchronous clock support with TX, RX, CTS, RTS, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5227,8 +4719,8 @@
 					"candidates": [
 						{
 							"pinId": "PA2",
-							"af": "USART2_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa2-af7-usart2-tx"]
 						}
 					]
 				},
@@ -5240,8 +4732,8 @@
 					"candidates": [
 						{
 							"pinId": "PA3",
-							"af": "USART2_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa3-af7-usart2-rx"]
 						}
 					]
 				},
@@ -5253,13 +4745,13 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "USART2_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa0-af7-usart2-cts"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "USART2_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pd3-af7-usart2-cts"]
 						}
 					]
 				},
@@ -5271,8 +4763,8 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "USART2_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa1-af7-usart2-rts"]
 						}
 					]
 				},
@@ -5284,8 +4776,8 @@
 					"candidates": [
 						{
 							"pinId": "PA4",
-							"af": "USART2_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pa4-af7-usart2-ck"]
 						}
 					]
 				}
@@ -5297,12 +4789,7 @@
 			"label": "USART3",
 			"description": "USART serial interface with synchronous clock support with TX, RX, CTS, RTS, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5312,18 +4799,19 @@
 					"candidates": [
 						{
 							"pinId": "PA13",
-							"af": "USART3_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa13-af4-usart3-tx"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "USART3_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc10-af7-usart3-tx"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "USART3_TX",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF7 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af7-usart3-tx"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				},
@@ -5335,18 +4823,18 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "USART3_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa14-af4-usart3-rx"]
 						},
 						{
 							"pinId": "PB11",
-							"af": "USART3_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb11-af7-usart3-rx"]
 						},
 						{
 							"pinId": "PC11",
-							"af": "USART3_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc11-af7-usart3-rx"]
 						}
 					]
 				},
@@ -5358,13 +4846,13 @@
 					"candidates": [
 						{
 							"pinId": "PA15",
-							"af": "USART3_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa15-af4-usart3-cts"]
 						},
 						{
 							"pinId": "PB13",
-							"af": "USART3_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb13-af7-usart3-cts"]
 						}
 					]
 				},
@@ -5376,13 +4864,13 @@
 					"candidates": [
 						{
 							"pinId": "PA12",
-							"af": "USART3_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa12-af4-usart3-rts"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "USART3_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb14-af7-usart3-rts"]
 						}
 					]
 				},
@@ -5394,18 +4882,18 @@
 					"candidates": [
 						{
 							"pinId": "PA11",
-							"af": "USART3_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pa11-af4-usart3-ck"]
 						},
 						{
 							"pinId": "PB12",
-							"af": "USART3_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pb12-af7-usart3-ck"]
 						},
 						{
 							"pinId": "PC12",
-							"af": "USART3_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc12-af7-usart3-ck"]
 						}
 					]
 				}
@@ -5417,12 +4905,7 @@
 			"label": "USART4",
 			"description": "USART serial interface with synchronous clock support with TX, RX, RTS, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5432,13 +4915,13 @@
 					"candidates": [
 						{
 							"pinId": "PC6",
-							"af": "USART4_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc6-af7-usart4-tx"]
 						},
 						{
 							"pinId": "PF4",
-							"af": "USART4_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pf4-af7-usart4-tx"]
 						}
 					]
 				},
@@ -5450,13 +4933,13 @@
 					"candidates": [
 						{
 							"pinId": "PC7",
-							"af": "USART4_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc7-af7-usart4-rx"]
 						},
 						{
 							"pinId": "PF3",
-							"af": "USART4_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pf3-af7-usart4-rx"]
 						}
 					]
 				},
@@ -5468,8 +4951,8 @@
 					"candidates": [
 						{
 							"pinId": "PE0",
-							"af": "USART4_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pe0-af7-usart4-rts"]
 						}
 					]
 				},
@@ -5481,8 +4964,8 @@
 					"candidates": [
 						{
 							"pinId": "PC8",
-							"af": "USART4_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF7",
+							"routingOptionIds": ["pc8-af7-usart4-ck"]
 						}
 					]
 				}
@@ -5494,12 +4977,7 @@
 			"label": "USART5",
 			"description": "USART serial interface with synchronous clock support with TX, RX, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5509,13 +4987,13 @@
 					"candidates": [
 						{
 							"pinId": "PE0",
-							"af": "USART5_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pe0-af4-usart5-tx"]
 						},
 						{
 							"pinId": "PE3",
-							"af": "USART5_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pe3-af11-usart5-tx"]
 						}
 					]
 				},
@@ -5527,8 +5005,8 @@
 					"candidates": [
 						{
 							"pinId": "PF5",
-							"af": "USART5_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pf5-af4-usart5-rx"]
 						}
 					]
 				},
@@ -5539,9 +5017,10 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PE15",
-							"af": "USART5_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF11 (PE15)",
+							"routingOptionIds": ["pe15-pb10-pe15-af11-usart5-ck"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				}
@@ -5553,12 +5032,7 @@
 			"label": "USART6",
 			"description": "USART serial interface with synchronous clock support with TX, RX, CTS, RTS, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5568,23 +5042,23 @@
 					"candidates": [
 						{
 							"pinId": "PA0",
-							"af": "USART6_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pa0-af8-usart6-tx"]
 						},
 						{
 							"pinId": "PA12",
-							"af": "USART6_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pa12-af6-usart6-tx"]
 						},
 						{
 							"pinId": "PB9",
-							"af": "USART6_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb9-af8-usart6-tx"]
 						},
 						{
 							"pinId": "PC10",
-							"af": "USART6_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pc10-af8-usart6-tx"]
 						}
 					]
 				},
@@ -5596,23 +5070,23 @@
 					"candidates": [
 						{
 							"pinId": "PA1",
-							"af": "USART6_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pa1-af8-usart6-rx"]
 						},
 						{
 							"pinId": "PA11",
-							"af": "USART6_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF6",
+							"routingOptionIds": ["pa11-af6-usart6-rx"]
 						},
 						{
 							"pinId": "PB8",
-							"af": "USART6_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb8-af8-usart6-rx"]
 						},
 						{
 							"pinId": "PC11",
-							"af": "USART6_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pc11-af8-usart6-rx"]
 						}
 					]
 				},
@@ -5624,13 +5098,13 @@
 					"candidates": [
 						{
 							"pinId": "PB0",
-							"af": "USART6_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb0-af8-usart6-cts"]
 						},
 						{
 							"pinId": "PB15",
-							"af": "USART6_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb15-af8-usart6-cts"]
 						}
 					]
 				},
@@ -5642,13 +5116,13 @@
 					"candidates": [
 						{
 							"pinId": "PA15",
-							"af": "USART6_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pa15-af8-usart6-rts"]
 						},
 						{
 							"pinId": "PB14",
-							"af": "USART6_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pb14-af8-usart6-rts"]
 						}
 					]
 				},
@@ -5659,24 +5133,25 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PA10",
-							"af": "USART6_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PA2",
+							"af": "AF3",
+							"routingOptionIds": ["pa2-af3-usart6-ck"]
 						},
 						{
-							"pinId": "PA2",
-							"af": "USART6_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PA10",
+							"af": "AF6",
+							"routingOptionIds": ["pa10-af6-usart6-ck"]
 						},
 						{
 							"pinId": "PD3",
-							"af": "USART6_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pd3-af8-usart6-ck"]
 						},
 						{
-							"pinId": "PE15",
-							"af": "USART6_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PE15_PB10",
+							"af": "AF9 (PB10)",
+							"routingOptionIds": ["pe15-pb10-pb10-af9-usart6-ck"],
+							"notes": "PB10 and PE15 are shorted inside the CH32H415; do not configure both as outputs."
 						}
 					]
 				}
@@ -5688,12 +5163,7 @@
 			"label": "USART7",
 			"description": "USART serial interface with synchronous clock support with TX, RX, CTS, RTS, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5702,19 +5172,19 @@
 					"defaultEnabled": true,
 					"candidates": [
 						{
-							"pinId": "PB13",
-							"af": "USART7_TX",
-							"routingOptionIds": ["default"]
+							"pinId": "PB6",
+							"af": "AF14",
+							"routingOptionIds": ["pb6-af14-usart7-tx"]
 						},
 						{
-							"pinId": "PB6",
-							"af": "USART7_TX",
-							"routingOptionIds": ["default"]
+							"pinId": "PB13",
+							"af": "AF14",
+							"routingOptionIds": ["pb13-af14-usart7-tx"]
 						},
 						{
 							"pinId": "PC12",
-							"af": "USART7_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pc12-af8-usart7-tx"]
 						}
 					]
 				},
@@ -5726,8 +5196,8 @@
 					"candidates": [
 						{
 							"pinId": "PB12",
-							"af": "USART7_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF14",
+							"routingOptionIds": ["pb12-af14-usart7-rx"]
 						}
 					]
 				},
@@ -5739,8 +5209,8 @@
 					"candidates": [
 						{
 							"pinId": "PC9",
-							"af": "USART7_CTS",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pc9-af8-usart7-cts"]
 						}
 					]
 				},
@@ -5752,8 +5222,8 @@
 					"candidates": [
 						{
 							"pinId": "PC8",
-							"af": "USART7_RTS",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pc8-af8-usart7-rts"]
 						}
 					]
 				},
@@ -5764,14 +5234,14 @@
 					"defaultEnabled": false,
 					"candidates": [
 						{
-							"pinId": "PB14",
-							"af": "USART7_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PB4",
+							"af": "AF14",
+							"routingOptionIds": ["pb4-af14-usart7-ck"]
 						},
 						{
-							"pinId": "PB4",
-							"af": "USART7_CK",
-							"routingOptionIds": ["default"]
+							"pinId": "PB14",
+							"af": "AF13",
+							"routingOptionIds": ["pb14-af13-usart7-ck"]
 						}
 					]
 				}
@@ -5783,12 +5253,7 @@
 			"label": "USART8",
 			"description": "USART serial interface with synchronous clock support with TX, RX, and CK signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "TX",
@@ -5798,13 +5263,13 @@
 					"candidates": [
 						{
 							"pinId": "PA15",
-							"af": "USART8_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pa15-af11-usart8-tx"]
 						},
 						{
 							"pinId": "PB4",
-							"af": "USART8_TX",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pb4-af11-usart8-tx"]
 						}
 					]
 				},
@@ -5816,8 +5281,8 @@
 					"candidates": [
 						{
 							"pinId": "PB3",
-							"af": "USART8_RX",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pb3-af11-usart8-rx"]
 						}
 					]
 				},
@@ -5829,18 +5294,18 @@
 					"candidates": [
 						{
 							"pinId": "PA14",
-							"af": "USART8_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF11",
+							"routingOptionIds": ["pa14-af11-usart8-ck"]
 						},
 						{
 							"pinId": "PB7",
-							"af": "USART8_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF10",
+							"routingOptionIds": ["pb7-af10-usart8-ck"]
 						},
 						{
 							"pinId": "PE6",
-							"af": "USART8_CK",
-							"routingOptionIds": ["default"]
+							"af": "AF8",
+							"routingOptionIds": ["pe6-af8-usart8-ck"]
 						}
 					]
 				}
@@ -5852,12 +5317,7 @@
 			"label": "USBHS",
 			"description": "USB interface with DM and DP signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "DM",
@@ -5867,8 +5327,8 @@
 					"candidates": [
 						{
 							"pinId": "PB9",
-							"af": "USBHS_DM",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pb9-usbhs-dm"]
 						}
 					]
 				},
@@ -5880,8 +5340,8 @@
 					"candidates": [
 						{
 							"pinId": "PB8",
-							"af": "USBHS_DP",
-							"routingOptionIds": ["default"]
+							"af": null,
+							"routingOptionIds": ["pb8-usbhs-dp"]
 						}
 					]
 				}
@@ -5893,12 +5353,7 @@
 			"label": "USBPD1",
 			"description": "USBPD1 peripheral with 2 configurable signals.",
 			"colorHint": null,
-			"routingOptions": [
-				{
-					"id": "default",
-					"label": "Default"
-				}
-			],
+			"routingOptions": [],
 			"signals": [
 				{
 					"id": "CC1",
@@ -5908,8 +5363,8 @@
 					"candidates": [
 						{
 							"pinId": "PB3",
-							"af": "USBPD1_CC1",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb3-af4-usbpd1-cc1"]
 						}
 					]
 				},
@@ -5921,8 +5376,8 @@
 					"candidates": [
 						{
 							"pinId": "PB4",
-							"af": "USBPD1_CC2",
-							"routingOptionIds": ["default"]
+							"af": "AF4",
+							"routingOptionIds": ["pb4-af4-usbpd1-cc2"]
 						}
 					]
 				}

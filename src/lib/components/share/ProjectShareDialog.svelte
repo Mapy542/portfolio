@@ -147,7 +147,6 @@
 		>
 			<div class="share-dialog__header">
 				<div>
-					<p class="share-dialog__eyebrow">Share</p>
 					<h2 id="share-project-title">{title}</h2>
 				</div>
 				<button type="button" class="share-dialog__button" on:click={closeDialog}>
@@ -158,7 +157,6 @@
 			<section class="share-dialog__section">
 				<div class="share-dialog__section-head">
 					<div>
-						<p class="share-dialog__eyebrow">Long URL</p>
 						<h3>{longHeading}</h3>
 					</div>
 					<button
@@ -189,7 +187,6 @@
 			<section class="share-dialog__section">
 				<div class="share-dialog__section-head">
 					<div>
-						<p class="share-dialog__eyebrow">Short URL</p>
 						<h3>{shortHeading}</h3>
 					</div>
 				</div>
@@ -250,29 +247,20 @@
 		display: grid;
 		place-items: center;
 		padding: 1rem;
-		background: color-mix(in srgb, black 36%, transparent);
-		backdrop-filter: blur(10px);
+		background: color-mix(in srgb, var(--theme-bg-tertiary) 70%, transparent);
 	}
 
 	.share-dialog {
-		width: min(48rem, 100%);
+		width: min(44rem, 100%);
 		max-height: min(90vh, 56rem);
 		overflow: auto;
 		display: grid;
-		gap: 1rem;
-		padding: 1.2rem;
-		border-radius: 1.35rem;
-		border: 1px solid
-			var(
-				--share-dialog-border,
-				color-mix(in srgb, var(--theme-highlight, #4a6f88) 18%, transparent)
-			);
-		background: var(
-			--share-dialog-surface,
-			color-mix(in srgb, var(--theme-bg-secondary, white) 92%, var(--theme-bg-primary, white))
-		);
-		box-shadow: 0 18px 36px var(--share-dialog-shadow, color-mix(in srgb, black 16%, transparent));
-		color: var(--share-dialog-text, var(--theme-text-primary, #17222b));
+		gap: 0.6rem;
+		padding: 0.75rem;
+		border-radius: var(--theme-img-border-radius);
+		border: 1px solid var(--theme-bg-tertiary);
+		background: var(--theme-bg-primary);
+		color: var(--theme-text-primary);
 	}
 
 	.share-dialog__header,
@@ -281,13 +269,13 @@
 	.share-dialog__footer {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.75rem;
+		gap: 0.5rem;
 	}
 
 	.share-dialog__header,
 	.share-dialog__section-head {
 		justify-content: space-between;
-		align-items: start;
+		align-items: center;
 	}
 
 	.share-dialog__footer {
@@ -296,43 +284,23 @@
 
 	.share-dialog__section {
 		display: grid;
-		gap: 0.7rem;
-		padding: 1rem;
-		border-radius: 1.1rem;
-		background: var(
-			--share-dialog-section-surface,
-			color-mix(in srgb, var(--share-dialog-surface, white) 86%, var(--theme-bg-primary, white))
-		);
-		border: 1px solid
-			var(
-				--share-dialog-section-border,
-				color-mix(in srgb, var(--theme-highlight, #4a6f88) 12%, transparent)
-			);
-	}
-
-	.share-dialog__eyebrow {
-		margin: 0 0 0.35rem;
-		font-size: 0.72rem;
-		font-weight: 700;
-		letter-spacing: 0.14em;
-		text-transform: uppercase;
-		color: var(
-			--share-dialog-eyebrow,
-			color-mix(in srgb, var(--theme-highlight, #4a6f88) 72%, var(--theme-text-secondary, #52606d))
-		);
+		gap: 0.45rem;
+		padding: 0.6rem;
+		border-radius: var(--theme-img-border-radius);
+		background: var(--theme-bg-primary);
+		border: 1px solid var(--theme-bg-secondary);
 	}
 
 	.share-dialog h2,
 	.share-dialog h3 {
 		margin: 0;
-		font-family: 'Georgia', 'Times New Roman', serif;
 	}
 
 	.share-dialog__copy,
 	.share-dialog__status {
 		margin: 0;
-		line-height: 1.5;
-		color: var(--share-dialog-copy, var(--theme-text-secondary, #52606d));
+		line-height: 1.4;
+		color: var(--theme-text-secondary);
 	}
 
 	.share-dialog__field,
@@ -343,94 +311,72 @@
 
 	.share-dialog__field,
 	.share-dialog__empty {
-		border-radius: 1rem;
-		border: 1px solid
-			var(
-				--share-dialog-field-border,
-				color-mix(in srgb, var(--theme-highlight, #4a6f88) 18%, transparent)
-			);
-		background: var(
-			--share-dialog-field-surface,
-			color-mix(in srgb, var(--theme-bg-primary, white) 88%, white 12%)
-		);
+		box-sizing: border-box;
+		border-radius: var(--theme-img-border-radius);
+		border: 1px solid var(--theme-bg-tertiary);
+		background: var(--theme-bg-secondary);
 	}
 
 	.share-dialog__field {
-		min-height: 7.5rem;
-		padding: 0.85rem 1rem;
+		min-height: 5rem;
+		padding: 0.4rem 0.5rem;
 		resize: vertical;
-		color: var(--share-dialog-text, var(--theme-text-primary, #17222b));
+		font-family: var(--font-mono);
+		font-size: 0.85rem;
+		color: var(--theme-text-primary);
 	}
 
 	.share-dialog__empty {
-		padding: 0.9rem 1rem;
+		padding: 0.5rem;
 		border-style: dashed;
-		color: var(--share-dialog-copy, var(--theme-text-secondary, #52606d));
+		color: var(--theme-text-secondary);
 	}
 
 	.share-dialog__button {
-		border: 1px solid
-			var(
-				--share-dialog-button-border,
-				color-mix(in srgb, var(--theme-highlight, #4a6f88) 28%, transparent)
-			);
-		border-radius: 999px;
-		padding: 0.72rem 1rem;
-		background: var(
-			--share-dialog-button-surface,
-			color-mix(in srgb, var(--theme-bg-primary, white) 78%, white 22%)
-		);
-		color: var(--share-dialog-text, var(--theme-text-primary, #17222b));
+		border: 1px solid var(--theme-bg-tertiary);
+		border-radius: var(--theme-img-border-radius);
+		padding: 0.3rem 0.7rem;
+		background: var(--theme-bg-secondary);
+		color: var(--theme-text-primary);
 		cursor: pointer;
 		transition:
-			transform 120ms ease,
-			background-color 120ms ease,
-			border-color 120ms ease,
-			opacity 120ms ease;
+			background-color var(--transition-length),
+			border-color var(--transition-length);
 	}
 
 	.share-dialog__button--primary {
-		background: var(
-			--share-dialog-button-primary-surface,
-			color-mix(in srgb, var(--theme-accent, var(--theme-highlight, #4a6f88)) 18%, white 82%)
-		);
-		border-color: var(
-			--share-dialog-button-primary-border,
-			color-mix(in srgb, var(--theme-accent, var(--theme-highlight, #4a6f88)) 34%, transparent)
-		);
+		background: var(--theme-accent);
+		border-color: var(--theme-accent);
 	}
 
 	.share-dialog__button:hover {
-		transform: translateY(-1px);
-		background: color-mix(
-			in srgb,
-			var(--share-dialog-button-surface, white) 84%,
-			var(--theme-highlight, #4a6f88) 16%
-		);
-		border-color: color-mix(in srgb, var(--theme-highlight, #4a6f88) 36%, transparent);
+		background: color-mix(in srgb, var(--theme-accent) 35%, var(--theme-bg-secondary));
+		border-color: var(--theme-highlight);
+	}
+
+	.share-dialog__button--primary:hover {
+		background: color-mix(in srgb, var(--theme-accent) 80%, var(--theme-highlight));
 	}
 
 	.share-dialog__button:disabled {
-		opacity: 0.56;
+		opacity: 0.5;
 		cursor: not-allowed;
-		transform: none;
 	}
 
 	.share-dialog__button:disabled:hover {
-		background: var(
-			--share-dialog-button-surface,
-			color-mix(in srgb, var(--theme-bg-primary, white) 78%, white 22%)
-		);
-		border-color: var(
-			--share-dialog-button-border,
-			color-mix(in srgb, var(--theme-highlight, #4a6f88) 28%, transparent)
-		);
+		background: var(--theme-bg-secondary);
+		border-color: var(--theme-bg-tertiary);
+	}
+
+	.share-dialog__button--primary:disabled:hover {
+		background: var(--theme-accent);
+		border-color: var(--theme-accent);
 	}
 
 	.share-dialog__button:focus-visible,
 	.share-dialog__field:focus-visible {
-		outline: 2px solid color-mix(in srgb, var(--theme-highlight, #4a6f88) 48%, transparent);
-		outline-offset: 2px;
+		outline: 2px solid var(--theme-highlight);
+		outline-offset: 1px;
 	}
 
 	@media (max-width: 760px) {

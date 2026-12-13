@@ -635,14 +635,7 @@
 
 <section class="page-shell">
 	<header class="hero-card panel-card">
-		<div class="hero-copy">
-			<p class="eyebrow">Pinmux Planner</p>
-			<h1>Peripheral Pin Mapping Tool</h1>
-			<p class="lede">
-				Select a device, reserve GPIOs, route peripherals, and inspect the package footprint.
-				Project JSON, MCU JSON, and CSV export are available from this workspace.
-			</p>
-		</div>
+		<h1>Pinmux Planner</h1>
 
 		<div class="hero-controls">
 			<div class="field">
@@ -692,37 +685,40 @@
 				{/if}
 			</div>
 
-			<div class="hero-divider" aria-hidden="true"></div>
+			<div class="hero-right">
+				<label class="field field--name">
+					<span>Project Name</span>
+					<input
+						type="text"
+						value={$projectName}
+						on:input={(event) => setProjectName((event.currentTarget as HTMLInputElement).value)}
+					/>
+				</label>
 
-			<label class="field field--name">
-				<span>Project Name</span>
-				<input
-					type="text"
-					value={$projectName}
-					on:input={(event) => setProjectName((event.currentTarget as HTMLInputElement).value)}
-				/>
-			</label>
+				<div class="hero-actions">
+					<TransferActionPill
+						groupLabel="Project JSON actions"
+						formatLabel="JSON"
+						importLabel="Import Project JSON"
+						exportLabel="Export Project JSON"
+						onImport={triggerProjectImport}
+						onExport={handleExportProject}
+					/>
 
-			<div class="hero-actions">
-				<TransferActionPill
-					groupLabel="Project JSON actions"
-					formatLabel="JSON"
-					importLabel="Import Project JSON"
-					exportLabel="Export Project JSON"
-					onImport={triggerProjectImport}
-					onExport={handleExportProject}
-				/>
+					<TransferActionPill
+						groupLabel="CSV export action"
+						formatLabel="CSV"
+						exportLabel="Export CSV"
+						onExport={handleExportCsv}
+					/>
 
-				<TransferActionPill
-					groupLabel="CSV export action"
-					formatLabel="CSV"
-					exportLabel="Export CSV"
-					onExport={handleExportCsv}
-				/>
-
-				<button type="button" class="action-button" on:click={openShareProjectDialog}>
-					Share project as URL
-				</button>
+					<TransferActionPill
+						groupLabel="Share project"
+						formatLabel="URL"
+						shareLabel="Share project as URL"
+						onShare={openShareProjectDialog}
+					/>
+				</div>
 			</div>
 
 			{#if shareStatus || loadError}
@@ -824,15 +820,15 @@
 													)}
 											/>
 											<span>{signal.label}</span>
-											<small
-												>{signal.required
+											<small>
+												{signal.required
 													? 'required'
 													: !signal.canEnable
 														? 'unavailable'
 														: signal.defaultEnabled
 															? 'default on'
-															: 'default off'}</small
-											>
+															: 'default off'}
+											</small>
 											{#if row.routingOptions.length === 0 && signal.enabled && signal.routingOptions.length > 1}
 												<select
 													class="signal-route-select"
@@ -913,7 +909,7 @@
 						>
 							<span>{row.name}</span>
 							{#if row.id !== row.name}
-								<small>{row.id}</small>
+								<small title={row.id}>{row.id}</small>
 							{/if}
 						</button>
 
@@ -1005,10 +1001,7 @@
 
 	<section class="panel-card guide-card" aria-labelledby="pinmux-guide-heading">
 		<div class="panel-head guide-card__head">
-			<div>
-				<p class="eyebrow">Guide</p>
-				<h2 id="pinmux-guide-heading">Using This Tool</h2>
-			</div>
+			<h2 id="pinmux-guide-heading">Using This Tool</h2>
 		</div>
 
 		<div class="guide-grid">
@@ -1035,9 +1028,9 @@
 				<p>
 					If you find a bad pin mapping, missing device data, or solver behavior that looks wrong,
 					please raise an issue on
-					<a href="https://github.com/Mapy542/portfolio/issues" target="_blank" rel="noreferrer"
-						>this repository</a
-					>. I've used a variety of parsing methods to gather data programmatically from device
+					<a href="https://github.com/Mapy542/portfolio/issues" target="_blank" rel="noreferrer">
+						this repository
+					</a>. I've used a variety of parsing methods to gather data programmatically from device
 					datasheets. There may be parse errors, or just document ambiguities which lead to issues.
 					Always validate your configuration against official resources before using it in a real
 					design!
@@ -1049,124 +1042,91 @@
 
 <style>
 	:global(:root) {
-		--pinmux-accent: #2d8f85;
-		--pinmux-accent-soft: color-mix(in srgb, var(--pinmux-accent) 12%, var(--theme-bg-secondary));
-		--pinmux-warm: #d67f2d;
-		--pinmux-surface: color-mix(in srgb, var(--theme-bg-primary) 88%, var(--theme-bg-secondary));
-		--pinmux-surface-muted: color-mix(
-			in srgb,
-			var(--theme-bg-secondary) 78%,
-			var(--theme-bg-primary)
-		);
-		--pinmux-surface-elevated: color-mix(
-			in srgb,
-			var(--theme-bg-secondary) 92%,
-			var(--theme-bg-primary)
-		);
-		--pinmux-divider: color-mix(in srgb, var(--theme-highlight) 14%, transparent);
-		--pinmux-panel-border: color-mix(in srgb, var(--theme-highlight) 14%, transparent);
-		--pinmux-shadow: color-mix(in srgb, black 12%, transparent);
-		--share-dialog-border: var(--pinmux-panel-border);
-		--share-dialog-surface: var(--pinmux-surface);
-		--share-dialog-shadow: var(--pinmux-shadow);
-		--share-dialog-section-surface: var(--pinmux-surface-muted);
-		--share-dialog-section-border: color-mix(in srgb, var(--theme-highlight) 12%, transparent);
-		--share-dialog-eyebrow: color-mix(in srgb, var(--pinmux-warm) 78%, var(--theme-text-secondary));
-		--share-dialog-field-border: var(--pinmux-divider);
-		--share-dialog-field-surface: var(--pinmux-surface-elevated);
-		--share-dialog-button-surface: var(--pinmux-surface-elevated);
-		--share-dialog-button-border: var(--pinmux-divider);
-		--share-dialog-button-primary-surface: color-mix(
-			in srgb,
-			var(--pinmux-accent) 18%,
-			var(--pinmux-surface-elevated)
-		);
-		--share-dialog-button-primary-border: color-mix(in srgb, var(--pinmux-accent) 30%, transparent);
+		--pinmux-accent: var(--theme-highlight);
+		--pinmux-accent-soft: color-mix(in srgb, var(--theme-accent) 35%, var(--theme-bg-secondary));
+		--pinmux-surface: var(--theme-bg-primary);
+		--pinmux-surface-muted: var(--theme-bg-secondary);
+		--pinmux-surface-elevated: var(--theme-bg-primary);
+		--pinmux-divider: color-mix(in srgb, var(--theme-text-tertiary) 55%, var(--theme-bg-primary));
+		--pinmux-panel-border: var(--theme-bg-secondary);
+		--pinmux-error: color-mix(in srgb, red 65%, var(--theme-text-primary));
+		--pinmux-warning: color-mix(in srgb, orange 60%, var(--theme-text-primary));
 	}
 
 	.page-shell {
 		display: flex;
 		flex-direction: column;
-		gap: 1rem;
+		gap: 0.5rem;
 	}
 
 	.hero-card,
 	.panel-card {
 		background: var(--pinmux-surface);
 		border: 1px solid var(--pinmux-panel-border);
-		border-radius: 1.5rem;
-		box-shadow: 0 18px 36px var(--pinmux-shadow);
+		border-radius: var(--theme-img-border-radius);
 	}
 
 	.hero-card {
 		display: grid;
-		grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
-		gap: 1.5rem;
-		padding: 1.4rem;
+		gap: 0.4rem;
+		padding: 0.5rem 0.75rem;
 	}
 
-	.hero-copy h1,
-	.panel-head h2,
+	.hero-card h1 {
+		margin: 0;
+		font-size: 1.6rem;
+	}
+
+	.panel-head h2 {
+		margin: 0;
+		font-size: 1.1rem;
+	}
+
 	.guide-block h3,
 	.definition-note h3,
 	.diagnostics h3 {
 		margin: 0;
-		font-family: 'Georgia', 'Times New Roman', serif;
-	}
-
-	.hero-copy h1 {
-		font-size: clamp(1.8rem, 2.6vw, 2.8rem);
-	}
-
-	.lede {
-		max-width: 65ch;
-		margin: 0.75rem 0 0;
-		color: var(--theme-text-secondary);
-		line-height: 1.6;
-	}
-
-	.eyebrow {
-		margin: 0 0 0.35rem;
-		text-transform: uppercase;
-		letter-spacing: 0.14em;
-		font-size: 0.72rem;
-		font-weight: 700;
-		color: color-mix(in srgb, var(--pinmux-warm) 78%, var(--theme-text-secondary));
+		font-size: 0.95rem;
 	}
 
 	.hero-controls {
 		display: grid;
-		gap: 0.9rem;
-		align-content: start;
+		grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr);
+		gap: 0.5rem 1rem;
+		align-items: start;
 	}
 
-	.hero-divider {
-		height: 1px;
-		width: 100%;
-		background: var(--pinmux-divider);
+	.hero-controls > .field {
+		align-content: start;
 	}
 
 	.field {
 		display: grid;
-		gap: 0.35rem;
+		gap: 0.2rem;
 	}
 
 	.field--compact {
 		min-width: 0;
 	}
 
+	.hero-right {
+		display: grid;
+		gap: 0.4rem;
+		align-content: start;
+	}
+
 	.mcu-selector-row {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.65rem;
+		gap: 0.4rem;
 		align-items: end;
 	}
 
 	.mcu-selector-grid {
-		flex: 1 1 32rem;
+		flex: 1 1 24rem;
 		display: grid;
 		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 0.65rem;
+		gap: 0.4rem;
 	}
 
 	.mcu-selector-grid select {
@@ -1175,7 +1135,7 @@
 	}
 
 	.field span {
-		font-size: 0.82rem;
+		font-size: 0.78rem;
 		font-weight: 700;
 		color: var(--theme-text-secondary);
 	}
@@ -1192,41 +1152,39 @@
 	.field input,
 	.pin-grid select,
 	.pin-grid input {
-		border-radius: 0.9rem;
+		border-radius: var(--theme-img-border-radius);
 		border: 1px solid var(--pinmux-divider);
-		padding: 0.75rem 0.9rem;
-		background: var(--pinmux-surface-elevated);
+		padding: 0.25rem 0.45rem;
+		font-size: 0.88rem;
+		background: var(--theme-bg-primary);
 		color: var(--theme-text-primary);
-		box-shadow: inset 0 1px 0 color-mix(in srgb, white 4%, transparent);
+		min-width: 0;
 	}
 
 	button {
 		border: 1px solid var(--pinmux-divider);
-		border-radius: 999px;
-		padding: 0.72rem 1rem;
-		background: var(--pinmux-surface-elevated);
+		border-radius: var(--theme-img-border-radius);
+		padding: 0.3rem 0.65rem;
+		background: var(--theme-bg-secondary);
 		color: var(--theme-text-primary);
 		cursor: pointer;
 		transition:
-			transform 120ms ease,
-			background-color 120ms ease,
-			border-color 120ms ease;
+			background-color var(--transition-length) linear,
+			border-color var(--transition-length) linear;
 	}
 
 	button:hover {
-		transform: translateY(-1px);
-		background: color-mix(in srgb, var(--pinmux-surface-elevated) 84%, var(--pinmux-accent) 16%);
-		border-color: color-mix(in srgb, var(--pinmux-accent) 28%, transparent);
+		background: color-mix(in srgb, var(--theme-accent) 45%, var(--theme-bg-secondary));
+		border-color: var(--theme-highlight);
 	}
 
 	button:disabled {
 		opacity: 0.56;
 		cursor: not-allowed;
-		transform: none;
 	}
 
 	button:disabled:hover {
-		background: var(--pinmux-surface-elevated);
+		background: var(--theme-bg-secondary);
 		border-color: var(--pinmux-divider);
 	}
 
@@ -1235,20 +1193,33 @@
 	.field input:focus-visible,
 	.pin-grid select:focus-visible,
 	.pin-grid input:focus-visible {
-		outline: 2px solid color-mix(in srgb, var(--pinmux-accent) 52%, transparent);
-		outline-offset: 2px;
+		outline: 2px solid var(--theme-highlight);
+		outline-offset: 1px;
+	}
+
+	.pin-grid select,
+	.pin-grid input {
+		padding: 0.1rem 0.35rem;
+		font-size: 0.82rem;
 	}
 
 	.pin-focus {
-		background: var(--pinmux-surface-elevated);
+		background: var(--theme-bg-primary);
 		color: var(--theme-text-primary);
 		border: 1px solid var(--pinmux-divider);
+		padding: 0.15rem 0.4rem;
+		font-size: 0.88rem;
 	}
 
 	.pin-focus--gpio {
-		display: grid;
-		justify-items: start;
-		gap: 0.12rem;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: start;
+		gap: 0 0.35rem;
+		min-width: 0;
+		overflow: hidden;
+		text-align: left;
 	}
 
 	.pin-focus--gpio span {
@@ -1256,52 +1227,59 @@
 	}
 
 	.pin-focus--gpio small {
-		font-size: 0.72rem;
+		min-width: 0;
+		max-width: 100%;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+		font-size: 0.68rem;
 		color: var(--theme-text-secondary);
 	}
 
 	.hero-actions {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.65rem;
+		gap: 0.4rem;
 		align-items: center;
 	}
 
 	.hero-status-group {
 		display: grid;
-		gap: 0.55rem;
+		gap: 0.4rem;
+		grid-column: 1 / -1;
 	}
 
 	.hero-share-status,
 	.error-banner {
 		margin: 0;
-		padding: 0.8rem 0.95rem;
-		border-radius: 0.95rem;
+		padding: 0.35rem 0.6rem;
+		border-radius: var(--theme-img-border-radius);
+		font-size: 0.9rem;
 	}
 
 	.hero-share-status {
-		background: color-mix(in srgb, var(--pinmux-accent) 12%, var(--pinmux-surface-elevated));
-		border: 1px solid color-mix(in srgb, var(--pinmux-accent) 26%, transparent);
+		background: color-mix(in srgb, var(--theme-accent) 30%, var(--theme-bg-primary));
+		border: 1px solid var(--theme-highlight);
 		color: var(--theme-text-primary);
 	}
 
 	.error-banner {
-		background: color-mix(in srgb, #8f2416 10%, var(--pinmux-surface-elevated));
-		border: 1px solid color-mix(in srgb, #8f2416 24%, transparent);
-		color: #8f2416;
+		background: color-mix(in srgb, var(--pinmux-error) 12%, var(--theme-bg-primary));
+		border: 1px solid var(--pinmux-error);
+		color: var(--pinmux-error);
 	}
 
 	.workspace-grid {
 		display: grid;
-		grid-template-columns: minmax(16rem, 18rem) minmax(0, 1fr) minmax(18rem, 21rem);
-		gap: 1rem;
+		grid-template-columns: minmax(15rem, 17rem) minmax(0, 1fr) minmax(17rem, 20rem);
+		gap: 0.5rem;
 		align-items: start;
 	}
 
 	.guide-card {
-		padding: 1.15rem;
+		padding: 0.6rem 0.75rem;
 		display: grid;
-		gap: 0.9rem;
+		gap: 0.5rem;
 	}
 
 	.guide-card__head {
@@ -1311,72 +1289,68 @@
 	.guide-grid {
 		display: grid;
 		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 0.85rem;
+		gap: 0.5rem;
 	}
 
 	.guide-block {
 		display: grid;
-		gap: 0.45rem;
-		padding: 0.95rem;
-		border-radius: 1rem;
+		gap: 0.3rem;
+		padding: 0.5rem 0.65rem;
+		border-radius: var(--theme-img-border-radius);
 		background: var(--pinmux-surface-muted);
-		border: 1px solid color-mix(in srgb, var(--theme-highlight) 12%, transparent);
+		border: 1px solid var(--pinmux-panel-border);
 	}
 
 	.guide-block p {
 		margin: 0;
-		line-height: 1.6;
+		line-height: 1.45;
+		font-size: 0.92rem;
 		color: var(--theme-text-secondary);
 	}
 
-	.guide-block a {
-		color: var(--pinmux-accent);
-	}
-
 	.panel-column {
-		padding: 1rem;
+		padding: 0.5rem 0.65rem;
 		display: grid;
-		gap: 0.9rem;
-		min-height: 72vh;
+		gap: 0.5rem;
+		min-width: 0;
 	}
 
 	.panel-head {
 		display: flex;
 		justify-content: space-between;
-		gap: 1rem;
-		align-items: end;
+		gap: 0.5rem;
+		align-items: baseline;
 	}
 
 	.panel-meta {
 		margin: 0;
-		font-size: 0.85rem;
+		font-size: 0.8rem;
 		color: var(--theme-text-secondary);
 	}
 
 	.panel-scroll {
 		display: grid;
-		gap: 0.75rem;
+		gap: 0.4rem;
 		overflow: auto;
 		align-content: start;
 	}
 
 	.peripheral-card {
-		padding: 0.9rem;
-		border-radius: 1rem;
+		padding: 0.45rem 0.55rem;
+		border-radius: var(--theme-img-border-radius);
 		background: var(--pinmux-surface-muted);
-		border: 1px solid color-mix(in srgb, var(--theme-highlight) 12%, transparent);
+		border: 1px solid var(--pinmux-panel-border);
 		display: grid;
-		gap: 0.65rem;
+		gap: 0.3rem;
+		font-size: 0.9rem;
 	}
 
 	.peripheral-card--disabled {
 		opacity: 0.62;
 	}
 
-	.card--focused,
-	.pin-row--focused {
-		border-color: color-mix(in srgb, var(--pinmux-accent) 62%, transparent);
-		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--pinmux-accent) 32%, transparent);
+	.card--focused {
+		border-color: var(--theme-highlight);
 	}
 
 	.peripheral-topline,
@@ -1384,7 +1358,7 @@
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 0.75rem;
+		gap: 0.5rem;
 	}
 
 	.toggle-row {
@@ -1394,6 +1368,13 @@
 
 	.toggle-row input {
 		margin: 0;
+	}
+
+	.toggle-row div {
+		display: flex;
+		align-items: baseline;
+		flex-wrap: wrap;
+		gap: 0.1rem 0.5rem;
 	}
 
 	.toggle-row span,
@@ -1411,38 +1392,41 @@
 	.empty-state,
 	.definition-note p {
 		margin: 0;
-		line-height: 1.5;
+		line-height: 1.35;
+		font-size: 0.82rem;
+	}
+
+	.peripheral-summary {
+		font-size: 0.85rem;
 	}
 
 	.signal-field {
 		display: grid;
-		gap: 0.45rem;
+		gap: 0.25rem;
 	}
 
 	.signal-field > span {
-		font-size: 0.8rem;
+		font-size: 0.75rem;
 		font-weight: 700;
-		letter-spacing: 0.04em;
-		text-transform: uppercase;
 		color: var(--theme-text-secondary);
 	}
 
 	.signal-toggle-list {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.5rem;
+		gap: 0.25rem;
 	}
 
 	.signal-toggle {
 		display: inline-flex;
 		align-items: center;
 		flex-wrap: wrap;
-		gap: 0.45rem;
-		padding: 0.4rem 0.65rem;
-		border-radius: 999px;
+		gap: 0.3rem;
+		padding: 0.15rem 0.4rem;
+		border-radius: var(--theme-img-border-radius);
 		border: 1px solid var(--pinmux-divider);
-		background: var(--pinmux-surface-elevated);
-		font-size: 0.88rem;
+		background: var(--theme-bg-primary);
+		font-size: 0.82rem;
 	}
 
 	.signal-toggle input {
@@ -1451,18 +1435,17 @@
 
 	.signal-toggle small {
 		color: var(--theme-text-secondary);
-		font-size: 0.72rem;
+		font-size: 0.68rem;
 	}
 
 	.signal-route-select {
 		flex: 1 1 100%;
 		min-width: 0;
-		margin-top: 0.15rem;
 	}
 
 	.signal-toggle--enabled {
-		border-color: color-mix(in srgb, var(--pinmux-accent) 36%, transparent);
-		background: color-mix(in srgb, var(--pinmux-accent) 14%, var(--pinmux-surface-elevated));
+		border-color: var(--theme-highlight);
+		background: color-mix(in srgb, var(--theme-accent) 35%, var(--theme-bg-primary));
 	}
 
 	.signal-toggle--disabled {
@@ -1478,92 +1461,114 @@
 	.pin-static-note {
 		display: inline-flex;
 		align-items: center;
-		min-height: 2.5rem;
-		padding: 0 0.8rem;
-		border-radius: 0.85rem;
-		background: var(--pinmux-surface-elevated);
-		border: 1px solid color-mix(in srgb, var(--theme-highlight) 12%, transparent);
+		padding: 0.1rem 0.45rem;
+		border-radius: var(--theme-img-border-radius);
+		background: var(--theme-bg-secondary);
+		border: 1px solid var(--pinmux-panel-border);
 		color: var(--theme-text-secondary);
-		font-size: 0.9rem;
+		font-size: 0.75rem;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		min-width: 0;
 	}
 
 	.hint--error,
 	.diagnostic--error {
-		color: #8f2416;
+		color: var(--pinmux-error);
 	}
 
 	.pin-grid {
 		display: grid;
 		grid-template-columns:
-			minmax(6.75rem, 0.9fr) 4.75rem minmax(11rem, 1.2fr) minmax(8rem, 0.85fr)
-			minmax(10rem, 1fr);
-		gap: 0.7rem;
+			minmax(5.5rem, 0.8fr) 3.5rem minmax(9rem, 1.2fr) minmax(7rem, 0.8fr)
+			minmax(8rem, 1fr);
+		gap: 0.4rem;
 		align-items: center;
 	}
 
 	.pin-grid--header {
-		padding: 0 0.25rem 0.4rem;
-		font-size: 0.78rem;
+		padding: 0.2rem 0.4rem;
+		font-size: 0.75rem;
 		font-weight: 700;
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
 		color: var(--theme-text-secondary);
+		background: var(--theme-bg-secondary);
+		border: 1px solid var(--pinmux-panel-border);
+		border-radius: var(--theme-img-border-radius);
+	}
+
+	.pin-rows {
+		gap: 0;
+		border: 1px solid var(--pinmux-panel-border);
+		border-radius: var(--theme-img-border-radius);
+		font-size: 0.88rem;
 	}
 
 	.pin-row {
-		padding: 0.8rem;
-		border-radius: 1rem;
-		background: var(--pinmux-surface-muted);
-		border: 1px solid color-mix(in srgb, var(--theme-highlight) 12%, transparent);
+		padding: 0.2rem 0.4rem;
+		background: transparent;
+		border-bottom: 1px solid var(--pinmux-panel-border);
 		color: var(--theme-text-primary);
+	}
+
+	.pin-row:last-child {
+		border-bottom: 0;
+	}
+
+	.pin-row--focused {
+		background: color-mix(in srgb, var(--theme-accent) 35%, var(--theme-bg-primary));
+		box-shadow: inset 2px 0 0 var(--theme-highlight);
+	}
+
+	.pin-package {
+		font-weight: 700;
+		color: var(--theme-text-secondary);
 	}
 
 	.pin-assignment {
 		display: grid;
-		gap: 0.2rem;
+		grid-template-columns: auto 1fr;
+		gap: 0.4rem;
+		align-items: center;
+		min-width: 0;
+	}
+
+	.pin-assignment > div {
+		display: flex;
+		align-items: baseline;
+		flex-wrap: wrap;
+		gap: 0 0.4rem;
+		min-width: 0;
 	}
 
 	.pin-assignment strong {
 		color: var(--theme-text-primary);
 	}
 
-	.pin-package {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		min-height: 2.5rem;
-		padding: 0 0.85rem;
-		border-radius: 0.85rem;
-		background: var(--pinmux-surface-elevated);
-		border: 1px solid var(--pinmux-divider);
-		font-weight: 700;
-		color: var(--theme-text-secondary);
-	}
-
-	.pin-assignment {
-		grid-template-columns: auto 1fr;
-		gap: 0.65rem;
-		align-items: center;
+	.pin-assignment span {
+		font-size: 0.78rem;
 	}
 
 	.color-dot {
-		width: 0.8rem;
-		height: 0.8rem;
+		width: 0.7rem;
+		height: 0.7rem;
 		border-radius: 50%;
-		border: 1px solid color-mix(in srgb, black 15%, transparent);
+		border: 1px solid var(--pinmux-divider);
 	}
 
 	.definition-note,
 	.diagnostics {
 		display: grid;
-		gap: 0.5rem;
+		gap: 0.3rem;
 	}
 
 	.diagnostic {
 		margin: 0;
-		padding: 0.75rem 0.85rem;
-		border-radius: 0.9rem;
+		padding: 0.3rem 0.5rem;
+		border-radius: var(--theme-img-border-radius);
 		background: var(--pinmux-surface-muted);
+		font-size: 0.85rem;
+		line-height: 1.35;
 	}
 
 	.diagnostic--info {
@@ -1571,21 +1576,17 @@
 	}
 
 	.diagnostic--warning {
-		color: #8a5300;
+		color: var(--pinmux-warning);
 	}
 
 	@media (max-width: 1100px) {
-		.hero-card,
+		.hero-controls,
 		.workspace-grid {
 			grid-template-columns: 1fr;
 		}
 
 		.guide-grid {
 			grid-template-columns: 1fr;
-		}
-
-		.panel-column {
-			min-height: auto;
 		}
 	}
 
@@ -1598,7 +1599,7 @@
 	@media (max-width: 760px) {
 		.pin-grid,
 		.pin-grid--header {
-			grid-template-columns: minmax(6.5rem, 1fr) 4.25rem;
+			grid-template-columns: minmax(5.5rem, 1fr) 3.5rem;
 		}
 
 		.pin-grid--header span:nth-child(n + 3) {
