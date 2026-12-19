@@ -4,10 +4,10 @@
 		"description": "Posts not tied to a larger projects or area of work.",
 		"image": "logo.webp"
 	},
-	"Dust-Collection": {
-		"title": "Dust Collection",
-		"description": "Tips and tricks used on my wood working dust collection system.",
-		"image": "dust-separator/whole-collector.webp"
+	"Self-Hosted": {
+		"title": "Self-Hosted Tools",
+		"description": "Open-source systems and tools I host to support projects and workflows.",
+		"image": "partdb-label/list-of-parts.webp"
 	},
 	"Akron": {
 		"title": "University of Akron",
@@ -28,5 +28,10 @@
 		"title": "High School Projects",
 		"description": "Posts related to my time at Fort LeBoeuf High School.",
 		"image": "project-highlights/vex-xdrive.webp"
+	},
+	"Dust-Collection": {
+		"title": "Dust Collection",
+		"description": "Tips and tricks used on my wood working dust collection system.",
+		"image": "dust-separator/whole-collector.webp"
 	}
 }
