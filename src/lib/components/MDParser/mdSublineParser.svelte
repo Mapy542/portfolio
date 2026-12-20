@@ -1,6 +1,8 @@
 <script>
 	// @ts-nocheck
 
+	import { Math } from 'svelte-math';
+
 	export let markdownString = '';
 
 	function indentLevel(line) {
@@ -32,33 +34,47 @@
 </script>
 
 {#if markdownString !== ''}
-	<p style="margin-left: {indentLevel(markdownString)}em;">
-		{#each markdownString.split('**') as bold, index}
-			{#if index % 2 === 0}
-				{#each bold.split('_') as italic, index}
-					{#if index % 2 === 0}
-						{#each italic.split('<<') as underline, index}
+	{#each markdownString.split('$$') as math, index}
+		{#if index % 2 === 1}
+			<Math latex={math} displayMode={true} />
+		{:else}
+			<p style="margin-left: {indentLevel(markdownString)}em;">
+				{#each math.split('$') as math2, index}
+					{#if index % 2 === 1}
+						<Math latex={math2} />
+					{:else}
+						{#each math2.split('**') as bold, index}
 							{#if index % 2 === 0}
-								{#each underline.split('~~') as strikethrough, index}
+								{#each bold.split('_') as italic, index}
 									{#if index % 2 === 0}
-										{stripEscapeChars(strikethrough)}
+										{#each italic.split('<<') as underline, index}
+											{#if index % 2 === 0}
+												{#each underline.split('~~') as strikethrough, index}
+													{#if index % 2 === 0}
+														{stripEscapeChars(strikethrough)}
+													{:else}
+														<del>{stripEscapeChars(strikethrough)}</del>
+													{/if}
+												{/each}
+											{:else}
+												<u>{stripEscapeChars(underline)}</u>
+											{/if}
+										{/each}
 									{:else}
-										<del>{stripEscapeChars(strikethrough)}</del>
+										<em>{stripEscapeChars(italic)}</em>
 									{/if}
 								{/each}
 							{:else}
-								<u>{stripEscapeChars(underline)}</u>
+								<strong>{stripEscapeChars(bold)}</strong>
 							{/if}
 						{/each}
-					{:else}
-						<em>{stripEscapeChars(italic)}</em>
 					{/if}
 				{/each}
-			{:else}
-				<strong>{stripEscapeChars(bold)}</strong>
-			{/if}
-		{/each}
-	</p>
+				<!-- Close the $ split loop -->
+			</p>
+		{/if}
+	{/each}
+	<!-- Close the $$ split loop -->
 {/if}
 
 <style>

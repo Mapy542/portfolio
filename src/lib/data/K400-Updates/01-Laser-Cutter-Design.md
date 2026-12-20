@@ -17,7 +17,7 @@ The whole idea of this project was to reuse as many pieces of my current laser c
 ![laser tube](laser01/co2-tube.webp){Laser Tube}
 #!g
 
-I felt it was fine to sacrifice cut time by reusing the less powerful hardware from the K40. I could later upgrade to more power if necessary. Most large-format laser cutters have an 80-watt or higher laser tube, but the one I have is only 40 watts. This means, on average, double the cut time, which can add up fast on a large bed. But for the price of $0, I am willing to try with the low power.
+I felt it was fine to sacrifice cut time by reusing the less powerful hardware from the K40. I could later upgrade to more power if necessary. Most large-format laser cutters have an 80-watt or higher laser tube, but the one I have is only 40 watts. This means, on average, double the cut time, which can add up fast on a large bed. But for the price of 0 dollars, I am willing to try with the low power.
 
 During the planning process, I had the chance to acquire an old industrial 3D printer. The Dimension SST 768 from Stratasys, to be exact. It is an impressive washing machine-sized tool, with some uncommon features. It used a whole heated chamber rather than a heated bed like most printers, and every axis was driven with powerful Nema 23 stepper motors on 1/2-inch linear rods. Some other design quirks included the dual hot-end that was such a massive chunk of metal that the printer had a dedicated 120-volt DC power supply to drive it. The supply was developed directly by Stratasys because using 120 volts of direct current is almost unheard of. But AC induces noise into nearby circuits, and it would disrupt the temperature sensors used in the hotend.
 

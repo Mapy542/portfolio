@@ -25,7 +25,7 @@ Blast gates are often manually operated, meaning they require manual adjustment 
 
 ## Getting Blast Gates
 
-Blast gates can be purchased from various sources, including both physical stores and online retailers. However, cheap blast gates that most appeal to hobbyist woodworkers on Amazon can be purchased at $10-$12 apiece. They are cheaply assembled, injection molded parts. The gate, when closed, fits down into a slot to completely cut off airflow, but the slot is a closed area. Dust and chips inevitably settle in the slot and keep the gate from completely closing. This leaves a gap making every single blast gate eventually leak a significant amount of air. A better solution would be to let the gate continue down through the slot and out the other side of the gate. Then there is never an area for chips to build up.
+Blast gates can be purchased from various sources, including both physical stores and online retailers. However, cheap blast gates that most appeal to hobbyist woodworkers on Amazon can be purchased at 10-12 dollars apiece. They are cheaply assembled, injection molded parts. The gate, when closed, fits down into a slot to completely cut off airflow, but the slot is a closed area. Dust and chips inevitably settle in the slot and keep the gate from completely closing. This leaves a gap making every single blast gate eventually leak a significant amount of air. A better solution would be to let the gate continue down through the slot and out the other side of the gate. Then there is never an area for chips to build up.
 
 There are gates that use this design but are more expensive, but there’s a better option for anyone with a 3D printer, print your own!
 
@@ -50,6 +50,6 @@ One final note on assembly, alter the 3D design to make the sides of the gate th
 
 ## Results
 
-After printing, cutting, and assembling, you are left with a 4″ compatible blast gate that is easy to use and doesn’t leak air. It doesn’t clog with chips. I never calculated the cost of these blast gates, but the 3D prints used about 100 mL of resin per gate, and the wood parts were cut from 12″ x 24″ of plywood per gate. Estimating the cost, I paid about $3 in resin per gate and $1 in plywood, so it was significantly cheaper than any blast gate that could be found online.
+After printing, cutting, and assembling, you are left with a 4″ compatible blast gate that is easy to use and doesn’t leak air. It doesn’t clog with chips. I never calculated the cost of these blast gates, but the 3D prints used about 100 mL of resin per gate, and the wood parts were cut from 12″ x 24″ of plywood per gate. Estimating the cost, I paid about 3 dollars in resin per gate and 1 dollar in plywood, so it was significantly cheaper than any blast gate that could be found online.
 
 ![Finished Blast Gate](blast-gates/facing-away.webp)

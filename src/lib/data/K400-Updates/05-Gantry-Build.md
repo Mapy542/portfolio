@@ -8,7 +8,7 @@
 # The Gantry Build
 
 The gantry is the heart of the laser cutter, arguably the most important piece. It is the motion axis that directs the laser light down onto the cut. Its accuracy and speed determine the performance of the machine. Because of this, special care was taken when designing and with materials selection. The controlled motion of the gantry is defined by its linear rails, which constrain each axis down to a single degree of freedom that is parallel to the rail.  
-I chose to overspec the linear rails as I was purchasing cheap and potentially unreliable ones from Amazon. They were incredibly cheap to have 1200mm of rail and 4 linear bearings for under $100. I assumed that using a small percentage of the rails' rated capacity would lead to a longer lifespan and potentially less play in the system. This did end up hampering the performance of the system due to the mass of the large bearing, which I discuss more.
+I chose to overspec the linear rails as I was purchasing cheap and potentially unreliable ones from Amazon. They were incredibly cheap to have 1200mm of rail and 4 linear bearings for under 100 dollars. I assumed that using a small percentage of the rails' rated capacity would lead to a longer lifespan and potentially less play in the system. This did end up hampering the performance of the system due to the mass of the large bearing, which I discuss more.
 
 [Here. 1.0 Minimum Viable Product](/K400-Updates/10-Minimum Viable-Product)
 

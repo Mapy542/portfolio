@@ -55,7 +55,7 @@ In general, a 4” PVC pipe is a great middle ground between price and effective
 
 # Dust Collector
 
-Dust is picked up at the tool, pulled through piping, and needs to be separated from the air. This is the main job of the dust collector, in addition to drawing the air in. Dust collectors range in price and performance like tubing. It can range from a $20 shop vac to a 5 figure industrial separator. Each dust collector has a different size inlet to match its airflow. A shop-vac with a two-inch inlet works best with a 2″ pipe. It ensures the pipe maintains a self-cleaning airflow, but that the dust collector isn’t starved for air and can work effectively.
+Dust is picked up at the tool, pulled through piping, and needs to be separated from the air. This is the main job of the dust collector, in addition to drawing the air in. Dust collectors range in price and performance like tubing. It can range from a 20 dollar shop vac to a 5 figure industrial separator. Each dust collector has a different size inlet to match its airflow. A shop-vac with a two-inch inlet works best with a 2″ pipe. It ensures the pipe maintains a self-cleaning airflow, but that the dust collector isn’t starved for air and can work effectively.
 
 Keeping with the budget but powerful theme of 4″ PVC piping, the 2 HP Dust collector offered by Harbor Freight is an amazing deal for the price. It has a sealed 120-volt, 2-horsepower motor and a blower that can pull around 700-1000 cubic feet per minute of air. The filter system is a bit lacking, but that part is easy to upgrade.
 

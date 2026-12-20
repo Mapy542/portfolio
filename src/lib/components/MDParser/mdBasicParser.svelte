@@ -52,14 +52,14 @@
 		{:else if line.startsWith('[') && line.includes(')')}
 			{#if hasFileEnding(line) && !line.includes('http')}
 				<p>
-					<a href={line.split('(')[1].split(')')[0]} download
-						>{line.split('[')[1].split(']')[0]}
+					<a href={line.split('(')[1].split(')')[0]} download>
+						{line.split('[')[1].split(']')[0]}
 					</a>
 				</p>
 			{:else}
 				<p>
-					<a href={line.split('(')[1].split(')')[0]} data-sveltekit-preload-code
-						>{line.split('[')[1].split(']')[0]}
+					<a href={line.split('(')[1].split(')')[0]} data-sveltekit-preload-code>
+						{line.split('[')[1].split(']')[0]}
 					</a>
 				</p>
 			{/if}

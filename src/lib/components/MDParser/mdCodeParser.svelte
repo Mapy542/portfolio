@@ -1,6 +1,7 @@
 <script>
 	import hljs from 'highlight.js';
 	import { Mermaid } from '@friendofsvelte/mermaid';
+	import { Math } from 'svelte-math';
 	import { theme, Themes } from '#lib/stores/theme.js';
 	import { browser } from '$app/env';
 
@@ -13,6 +14,7 @@
 		browser ? getComputedStyle(document.documentElement).getPropertyValue(name).trim() : '';
 
 	let isMermaid = false;
+	let isMath = false;
 	let isGanttForceMaXWidth = false;
 	let mermaidString = '';
 
@@ -51,12 +53,18 @@
 		const lines = markdownString.split('\n');
 		const lang = lines[0]?.trim() || '';
 		isMermaid = lang === 'mermaid';
+		isMath = lang === 'math';
 		isGanttForceMaXWidth = lines[1]?.includes('gantt') || false;
-		code = (lang && (lang === 'mermaid' || hljs.getLanguage(lang)) ? lines.slice(1) : lines).join(
-			'\n'
-		);
+		code = (
+			lang && (lang === 'mermaid' || hljs.getLanguage(lang) || lang === 'math')
+				? lines.slice(1)
+				: lines
+		).join('\n');
 		if (isMermaid) {
 			mermaidString = code;
+		} else if (isMath) {
+			// Math code doesn't need highlighting
+			highlightedHtml = code;
 		} else if (lang && hljs.getLanguage(lang)) {
 			highlightedHtml = hljs.highlight(code, { language: lang }).value;
 		} else {
@@ -65,7 +73,7 @@
 	}
 </script>
 
-{#if !isMermaid}
+{#if !isMermaid && !isMath}
 	<div class="code-block">
 		<pre><code class="hljs">{@html highlightedHtml}</code></pre>
 		<button
@@ -78,6 +86,8 @@
 			⎘
 		</button>
 	</div>
+{:else if isMath}
+	<Math latex={code} displayMode />
 {:else if $theme === Themes.Dark}
 	<Mermaid
 		string={mermaidString}
